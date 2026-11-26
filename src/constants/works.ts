@@ -77,7 +77,10 @@ export const works: Works[] = [
           { title: 'Radix UI', logo: 'radixui' },
           { title: 'Motion', logo: 'framer' },
           { title: 'Lucide React', logo: 'lucide' },
-          { title: 'React Share', logo: 'react-share' }
+          { title: 'React Share', logo: 'react-share' },
+          { title: 'Antigravity', logo: 'antigravity' },
+          { title: 'GitHub Copilot', logo: 'githubcopilot' },
+          { title: 'OpenAI Codex', logo: 'openai' }
         ],
         link: 'https://www.ceciliaamighetti.com/',
         sourceCode: 'https://github.com/mlizama11/ceciliaamighetti'
