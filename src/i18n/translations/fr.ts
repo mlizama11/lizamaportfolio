@@ -84,6 +84,13 @@ export const fr: Translations = {
           'Modernisation du fonds culturel Emilia Prieto en refondant son site Bootstrap original avec Next.js. Cette plateforme rassemble l’œuvre de l’artiste, éducatrice, chanteuse et chercheuse en folklore costaricienne au sein d’une collection numérique dédiée.'
       },
       {
+        id: 4,
+        type: ProjectType.WEBDEV,
+        title: 'Mémorial et archive artistique de Cecilia Amighetti Prieto',
+        description:
+          'Création d’un mémorial numérique bilingue et d’une archive consultable pour la peintre costaricienne Cecilia Amighetti Prieto. Le site rassemble sa biographie, 36 œuvres, son parcours, ses expositions, des articles de presse et des archives audio.'
+      },
+      {
         id: 1,
         type: ProjectType.AUDIOVISUAL,
         title: 'Dépôt officiel des traités interaméricains de l’OEA',

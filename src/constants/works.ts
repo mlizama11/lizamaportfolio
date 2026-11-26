@@ -62,6 +62,25 @@ export const works: Works[] = [
           { title: 'MDX', logo: 'markdown' }
         ],
         link: 'https://emiliaprieto.com/'
+      },
+      {
+        id: 4,
+        title: 'Cecilia Amighetti Prieto Memorial & Archive',
+        description:
+          'Built a bilingual, searchable digital memorial and archive for Costa Rican painter Cecilia Amighetti Prieto. The site brings together her biography, 36 artworks, career timeline, exhibitions, press coverage, and archival audio.',
+        img: '/assets/ceciliaamighetti.webp',
+        techStack: [
+          { title: 'React', logo: 'react' },
+          { title: 'TypeScript', logo: 'typescript' },
+          { title: 'Vite', logo: 'vite' },
+          { title: 'Tailwind CSS', logo: 'tailwindcss' },
+          { title: 'Radix UI', logo: 'radixui' },
+          { title: 'Motion', logo: 'framer' },
+          { title: 'Lucide React', logo: 'lucide' },
+          { title: 'React Share', logo: 'react-share' }
+        ],
+        link: 'https://www.ceciliaamighetti.com/',
+        sourceCode: 'https://github.com/mlizama11/ceciliaamighetti'
       }
     ]
   },

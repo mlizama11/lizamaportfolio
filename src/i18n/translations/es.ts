@@ -84,6 +84,13 @@ export const es: Translations = {
           'Modernicé el archivo cultural de Emilia Prieto reconstruyendo su sitio original en Bootstrap con Next.js. La plataforma recopila la obra de la artista, educadora, cantante y folclorista costarricense en una colección digital accesible.'
       },
       {
+        id: 4,
+        type: ProjectType.WEBDEV,
+        title: 'Memorial y archivo artístico de Cecilia Amighetti Prieto',
+        description:
+          'Creé un memorial digital bilingüe y un archivo consultable para la pintora costarricense Cecilia Amighetti Prieto. El sitio reúne su biografía, 36 obras, trayectoria, exposiciones, cobertura de prensa y audio de archivo.'
+      },
+      {
         id: 1,
         type: ProjectType.AUDIOVISUAL,
         title: 'Repositorio Oficial de Tratados Interamericanos de la OEA',

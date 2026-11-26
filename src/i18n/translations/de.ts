@@ -84,6 +84,13 @@ export const de: Translations = {
           'Modernisierung des Kulturarchivs von Emilia Prieto durch Neugestaltung der ursprünglichen Bootstrap-Website mit Next.js. Die Plattform bündelt das Schaffen der costa-ricanischen Künstlerin, Pädagogin, Sängerin und Folkloreforscherin in einer digitalen Sammlung.'
       },
       {
+        id: 4,
+        type: ProjectType.WEBDEV,
+        title: 'Gedenkseite und Kunstarchiv für Cecilia Amighetti Prieto',
+        description:
+          'Entwickelte eine zweisprachige, durchsuchbare digitale Gedenkseite und ein Kunstarchiv für die costa-ricanische Malerin Cecilia Amighetti Prieto. Die Website bündelt ihre Biografie, 36 Werke, ihren Werdegang, Ausstellungen, Presseberichte und Archivaufnahmen.'
+      },
+      {
         id: 1,
         type: ProjectType.AUDIOVISUAL,
         title: 'Offizielles Archiv interamerikanischer Verträge der OAS',

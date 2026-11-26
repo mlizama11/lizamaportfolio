@@ -26,8 +26,8 @@ export default function Intro() {
   return (
     <Section id="home" className="relative">
       <div className="bg-accent/10 pointer-events-none absolute -top-10 -right-20 -z-10 size-72 rounded-full blur-[110px]" />
-      <div className="grid items-center gap-10 md:grid-cols-[1fr_auto] md:gap-16">
-        <div className="flex flex-col items-start gap-8">
+      <div className="grid grid-flow-row-dense items-center gap-10 md:grid-cols-[1fr_auto] md:gap-12">
+        <div className="order-2 flex flex-col items-start gap-8 md:order-1">
           <div className="border-primary/20 bg-primary/5 text-primary flex items-center gap-2 rounded-full border px-3 py-1.5 font-mono text-xs tracking-wide">
             <span className="bg-primary size-1.5 animate-pulse rounded-full" />
             {t.intro.badge} <span className="text-muted-foreground">/</span>{' '}
@@ -108,14 +108,22 @@ export default function Intro() {
           </div>
         </div>
 
-        <div className="mx-auto w-full max-w-76 md:mr-8">
+        <div className="group outline-muted-foreground/20 relative order-1 h-50 w-75 cursor-pointer overflow-hidden rounded-lg outline outline-offset-4 outline-dashed md:order-1 md:h-75 md:w-100 lg:h-93.75 lg:w-125">
           <Image
-            className="aspect-4/5 w-full rounded-2xl object-cover object-[50%_35%]"
+            className="absolute inset-0 h-full w-full object-cover opacity-100 transition-all duration-500 ease-out motion-safe:group-hover:scale-105 motion-safe:group-hover:opacity-0"
             src="/assets/mlizama768x512.jpg"
             alt="Portrait of Mauricio Lizama"
             width={768}
             height={512}
             priority
+          />
+          <Image
+            className="absolute inset-0 h-full w-full object-cover opacity-0 transition-all duration-500 ease-out motion-safe:group-hover:scale-105 motion-safe:group-hover:opacity-100"
+            src="/assets/mlizama768x512hover.png"
+            alt=""
+            aria-hidden="true"
+            width={1537}
+            height={1023}
           />
         </div>
       </div>

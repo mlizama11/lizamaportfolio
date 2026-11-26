@@ -84,6 +84,13 @@ export const en: Translations = {
           'Modernized the Emilia Prieto cultural archive by rebuilding its original Bootstrap site in Next.js. The platform brings together the Costa Rican artist, educator, singer, and folklore scholar’s work in a focused digital collection.'
       },
       {
+        id: 4,
+        type: ProjectType.WEBDEV,
+        title: 'Cecilia Amighetti Prieto Memorial & Archive',
+        description:
+          'Built a bilingual, searchable digital memorial and archive for Costa Rican painter Cecilia Amighetti Prieto. The site brings together her biography, 36 artworks, career timeline, exhibitions, press coverage, and archival audio.'
+      },
+      {
         id: 1,
         type: ProjectType.AUDIOVISUAL,
         title: 'OAS Official Repository of Inter-American Treaties',
