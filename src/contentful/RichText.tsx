@@ -19,7 +19,7 @@ function RichText({ document }: RichTextProps) {
   const options = {
     renderMark: {
       [MARKS.CODE]: (text: React.ReactNode) => (
-        <code className="rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[0.9em] text-foreground">
+        <code className="border-border bg-muted text-foreground rounded border px-1.5 py-0.5 font-mono text-[0.9em]">
           {text}
         </code>
       )
@@ -58,19 +58,21 @@ function RichText({ document }: RichTextProps) {
 
       [BLOCKS.PARAGRAPH]: (node: Block | Inline, children: React.ReactNode) => {
         return (
-          <p className="mb-6 text-[15px] leading-8 text-muted-foreground">{children}</p>
+          <p className="text-muted-foreground mb-6 text-[15px] leading-8">
+            {children}
+          </p>
         );
       },
       [BLOCKS.HEADING_4]: (node: Block | Inline, children: React.ReactNode) => {
         return (
-          <h2 className="font-montserrat mt-10 mb-4 text-2xl font-semibold text-foreground">
+          <h2 className="font-montserrat text-foreground mt-10 mb-4 text-2xl font-semibold">
             {children}
           </h2>
         );
       },
       [BLOCKS.QUOTE]: (node: Block | Inline, children: React.ReactNode) => {
         return (
-          <blockquote className="my-8 border-l-2 border-primary bg-muted px-5 py-4 text-foreground [&>p:first-child]:m-0">
+          <blockquote className="border-primary bg-muted text-foreground my-8 border-l-2 px-5 py-4 [&>p:first-child]:m-0">
             {children}
           </blockquote>
         );
@@ -85,7 +87,7 @@ function RichText({ document }: RichTextProps) {
           <NextLink
             href={url}
             target="_blank"
-            className="font-medium text-primary underline decoration-primary/30 underline-offset-4 hover:text-foreground"
+            className="text-primary decoration-primary/30 hover:text-foreground font-medium underline underline-offset-4"
           >
             {children}
           </NextLink>
@@ -98,7 +100,7 @@ function RichText({ document }: RichTextProps) {
   }
 
   return (
-    <div className="max-w-none text-[15px] leading-8 text-muted-foreground [&_pre]:my-7 [&_pre]:overflow-x-auto [&_pre]:rounded-xl [&_pre]:border [&_pre]:border-border [&_pre]:bg-card [&_pre]:p-5 [&_pre]:font-mono [&_pre]:text-sm [&_pre]:leading-7 [&_pre]:text-card-foreground">
+    <div className="text-muted-foreground [&_pre]:border-border [&_pre]:bg-card [&_pre]:text-card-foreground max-w-none text-[15px] leading-8 [&_pre]:my-7 [&_pre]:overflow-x-auto [&_pre]:rounded-xl [&_pre]:border [&_pre]:p-5 [&_pre]:font-mono [&_pre]:text-sm [&_pre]:leading-7">
       {documentToReactComponents(document, options)}
     </div>
   );

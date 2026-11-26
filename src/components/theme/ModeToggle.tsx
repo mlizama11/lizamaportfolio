@@ -26,20 +26,14 @@ export function ModeToggle() {
 
   return (
     <div className="flex items-center gap-1.5">
-      <PiSun
-        aria-hidden="true"
-        className="size-4 text-primary"
-      />
+      <PiSun aria-hidden="true" className="text-primary size-4" />
       <Switch
         id="dark-mode-switch"
         checked={isDarkMode}
         onCheckedChange={toggleDarkMode}
         aria-label="Toggle dark mode"
       />
-      <PiMoon
-        aria-hidden="true"
-        className="size-4 text-muted-foreground"
-      />
+      <PiMoon aria-hidden="true" className="text-muted-foreground size-4" />
     </div>
   );
 }

@@ -1,0 +1,4727 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "uzjxj1sjy89z"
+        }
+      },
+      "id": "6TP3IqUkX7BloVXABmdafa",
+      "type": "Entry",
+      "createdAt": "2025-12-05T10:37:12.455Z",
+      "updatedAt": "2026-05-12T12:32:34.672Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 62,
+      "revision": 16,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "blogPost"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "title": "The subjective nature of good programming practices",
+      "slug": "good-practices-in-programming",
+      "description": "Adopting best practices can be overwhelming for any technology team. However, by identifying the underlying causes of these challenges, we can cultivate happier and more productive teams. Ultimately, our goal should be to prioritize practices that foster happiness, leading to consistent and clear code development.",
+      "date": "2025-12-05T11:00+01:00",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "In the world of software and web development, adherence to ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“best practices”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " — principles such as SOLID, DRY, KISS, YAGNI, TDD, and Clean Architecture — is often treated as moral dogma. These standards, passed down by senior architects and industry leaders, are intended to serve as benchmarks for code quality, guiding teams toward maintainable and scalable systems.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "For many software development teams that lack a programmer with 12 to 15 years of experience — especially teams composed primarily of junior and mid-level developers — building applications according to these standards can be challenging and filled with uncertainty. The difficulty is not necessarily a lack of technical skill, but the ambiguity involved in deciding which practices should be applied, when they should be applied, and to what extent.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The search for the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“correct”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " solution often leads to intense debates and significant time loss. Although we understand many principles associated with ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“good practices,”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " their implementation is deeply context-dependent. What works exceptionally well in one project may become unnecessary complexity in another.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "There is no one-size-fits-all approach to coding. A practice that benefits a large-scale financial system may be excessive for an internal startup tool. Test-driven development might improve reliability in mission-critical software while slowing down experimentation in an early prototype. Likewise, a microservice architecture may support scalability for a large organization but create operational chaos for a small team.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This does not mean that best practices are meaningless or purely based on personal opinion. Engineering principles remain valuable because they provide teams with a shared vocabulary, proven patterns, and a foundation for maintainability. However, applying them effectively requires judgment rather than blind adherence.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "In many teams, especially those without highly experienced technical leadership, disagreements about architecture or code organization can evolve into ideological conflicts. Mid-level developers who strongly believe in a particular approach may criticize alternative solutions during code reviews or meetings, creating a tense atmosphere that stifles creativity and collaboration. What one developer considers “elegant composition,” another may see as “unnecessary abstraction.”",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This is the kind of situation that healthy engineering cultures should avoid — or learn to overcome through respectful communication habits. When teams spend hours arguing about folder organization, naming conventions, or refactoring strategies without making meaningful progress, the process risks becoming a performative ritual rather than productive engineering work. In some cases, developers defend patterns not because they solve concrete problems, but because those patterns are associated with seniority or technical prestige.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Experienced Canadian software developer Josh Comeau explains that ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“the real world is chaotic and nuanced. A single snippet of code can be a good idea in one context and a bad idea in another. ‘Best Practices’ creates the illusion of a single, universally applicable approach, but that’s not the case.”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Comeau also created a course titled The Joy of React, which includes a module called ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“Happy Practices.”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " In this module, he presents examples of standards and patterns that he personally found beneficial in his work. The most important aspect of this approach is the humility with which these practices are presented. Rather than treating patterns as absolute truths, he encourages developers to remain open to dialogue, experimentation, and alternative perspectives.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "That mindset is essential because software development is shaped by context. Every project is created according to specific business requirements, technical constraints, deadlines, and team dynamics. Architectural decisions are made within a particular moment in time, and those decisions may need to evolve as the product, company, or technology changes.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "During my years working at a startup, I learned that every new developer who joined the team brought different implementation ideas and experiences from previous workplaces. Many of these perspectives challenged our assumptions and introduced valuable improvements. Through those interactions, I realized that technical growth is often less about defending certainty and more about developing the humility to continuously learn from others.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Experience in software engineering is not simply the accumulation of technical knowledge or familiarity with design patterns. Truly experienced developers understand trade-offs. They know when to prioritize simplicity over abstraction, delivery over perfection, and collaboration over ego. They recognize that maintaining a healthy and respectful team environment is often just as important as writing elegant code.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "There is rarely an absolute truth in programming. The strongest solutions usually emerge not from rigid adherence to ideology, but from teams capable of constructive discussion, adaptability, and mutual respect. Great software is ultimately built by teams that collaborate well together — not by teams obsessed with proving who is technically right.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "uzjxj1sjy89z"
+            }
+          },
+          "id": "4D13CSVLdk5tKJVVUPlwXp",
+          "type": "Asset",
+          "createdAt": "2025-12-05T10:37:01.921Z",
+          "updatedAt": "2025-12-05T10:37:01.921Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 6,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Good practices in programming",
+          "description": "",
+          "file": {
+            "url": "//images.ctfassets.net/uzjxj1sjy89z/4D13CSVLdk5tKJVVUPlwXp/2b39881b6a75aadcc19ce7546199d4d3/illustrationgoodpractices.jpg",
+            "details": {
+              "size": 204413,
+              "image": {
+                "width": 800,
+                "height": 600
+              }
+            },
+            "fileName": "illustrationgoodpractices.jpg",
+            "contentType": "image/jpeg"
+          }
+        }
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "uzjxj1sjy89z"
+        }
+      },
+      "id": "5upfmTrIg19SOZOqYyFOp0",
+      "type": "Entry",
+      "createdAt": "2025-11-25T14:51:40.197Z",
+      "updatedAt": "2026-01-07T08:30:36.487Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 75,
+      "revision": 23,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "blogPost"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "title": "Mario Fernández Silva: “A wall is the acceptance of a failed policy”",
+      "slug": "mario-fernandez-silva-a-wall-is-the-acceptance-of-a-failed-policy",
+      "description": "Analysis and thoughts on the Israeli-Palestinian conflict in 2004, in the context of the US-led “War on Terror”, by historian Mario Fernández Silva (1949-2015).",
+      "date": "2004-08-02T07:00+13:00",
+      "body": {
+        "data": {},
+        "content": [
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "3Mybk3gVniLfXVkpwAq7VQ",
+                  "type": "Asset",
+                  "createdAt": "2025-11-27T18:05:46.592Z",
+                  "updatedAt": "2025-11-27T18:05:46.592Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 7,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Mario Fernández Silva",
+                  "description": "Fernández Silva was fond of photography. Photo courtesy of Ariana Fernández.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/3Mybk3gVniLfXVkpwAq7VQ/49e104c84b68b4b9efc0e40fb30d4d76/mariofernandezsilva.jpg",
+                    "details": {
+                      "size": 44015,
+                      "image": {
+                        "width": 586,
+                        "height": 586
+                      }
+                    },
+                    "fileName": "mariofernandezsilva.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "I did an interview between June and July 2004 to the Costa Rican diplomat Mario Fernández Silva. He was former Deputy Minister of Foreign Affairs, Head of Mission to the European Union and specialist in the Middle East.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "For more than 50 years, the Arab-Israeli crisis has shocked the Middle East. The U.S.-led war on terrorism with its aggressions against Afghanistan and Iraq, following the attack of September 11, 2001, deepened the destabilization of the region. According to President Dwight D. Eisenhower (1890–1969), this was ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“the most strategically important area in the world.”",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "For Fernández Silva, a high level specialist in International Relations, a historian and Professor of public international law, the strategic-military objectives were two at the time: ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Oil control, not only from Iraq, but from the Middle East and the removal of Damocles' sword of the Iraqi threat to Israel.”",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "During our conversation that took place at his home in Barrio Don Bosco, San José, he shared his vision of the international situation and particularly of the Israeli-Palestinian conflict.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "value": "“Time will come when neither Ariel Sharon nor Yasser Arafat are going to be here, but the two peoples will continue to need a solution. Two peoples that strive in work and in trade and deserve peace.",
+                    "nodeType": "text"
+                  },
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "”",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "paragraph"
+              }
+            ],
+            "nodeType": "blockquote"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "As part of the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  },
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "“War on Terror”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": " initiated by the United States, following the 9/11 attacks that resulted in the wars in Afghanistan and Iraq. How has this affected the Israeli-Palestinian conflict which had been escalating since the second Intifada in 2000?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The Arab-Israeli conflict is one of the most important conflicts in the Middle East. With the so-called ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“War on Terror,”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " which began in Afghanistan against the Taliban giving refuge to Osama Bin Laden, the area was destabilized. Al-Qaeda and Saddam Hussein had no relationship and, instead, they were rather enemies. 9/11 was the pretext for driving the invasion of Iraq, which had as strategic-military objectives the control of oil, not only from this country, but from the Middle East.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "With Hussein eliminated, Israel was taken away from the threat of the sword of Damocles that represented Iraq. However, Bin Laden's Islamic extremist terrorism would strengthen its recruitment and intensify its attacks in this occupied country. Everything that happened followed the logic of Samuel Huntington and his ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Clash of Civilizations?,”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " which he wrote about the rivalry between the Chinese and the Islamic world towards the West.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The United States that uses Israel as an extension where the economic factor plays an important role in the American electorate pushes for an aggressive crusade for democracy and freedom. Bush's presidency, which until 9/11 was anodyne, as Michael Moore illustrated in his film Fahrenheit 9/11, also explained how this administration has done everything necessary to put us in an order of conflict and clash with the Islamic world.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Upsurge and radicalization has consequences for the Israeli-Palestinian conflict. Ariel Sharon caused the last Intifada in 2000 when he presented himself on the Esplanade of the Mosques with 400 bodyguards and security men. This provoked a counter-terrorism reaction from Palestinians, unacceptable and reprehensible, but understandable following the order of events. A month and a half ago, the Security Council, with 14 votes, condemned the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.deseret.com/2004/5/20/19829829/israelis-fire-on-palestinian-protesters"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "State of Israel for attacking a civilian demonstration with helicopter gunned out and a tank",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ". Much of these emerging facts and new enemies are explained to maintain a war economy, a logic that suits the political-military establishment and military industries, but not necessarily the peoples of the United States and Israel.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "What are the most important changes or events you can see in the Israeli-Palestinian conflict in recent years?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "An important and hopeful fact has been the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.theguardian.com/world/2003/jun/04/israel.qanda"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "value": "“Road map”",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " plan, which is a peace plan with a timetable proposed by the United States, the United Nations, the Russian Federation and the European Union. It is a treaty that seeks to resolve the status of Jerusalem. The idea is that it will be defined both as capital of the State of Israel as well as capital of the Palestinian State. It also establishes the right of return of populations that were displaced in 1948.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Another relevant fact would be that they have been building residential neighborhoods in the Palestinian territory occupied by the",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": " \"Tzahal,\" ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": "as the Israel Defense Forces are called. They have unilaterally withdrawn from the Gaza Strip, but the important thing is the settlements in Judea and Samaria, as the Israelis call the West Bank. These Jewish colonies are eating a very large part of Palestinian territory in that area. Last week, the Supreme Court of Justice of the State of Israel ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "http://news.bbc.co.uk/2/hi/middle_east/3111159.stm"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "condemned the construction of a wall",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " encompassing and protecting these settlements. Building a wall is the acceptance of a failed policy, because it prevents exchanges and escalates the situation.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "7LKaf1eBH21wm4Bj8NQq8u",
+                  "type": "Asset",
+                  "createdAt": "2025-11-29T08:11:55.596Z",
+                  "updatedAt": "2025-11-29T08:11:55.596Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 7,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Cartographic Regression (2012)",
+                  "description": "Cartographic history of the Israeli–Palestinian conflict.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/7LKaf1eBH21wm4Bj8NQq8u/f07358d7f6b69c57ef16515c6542fd46/israeli-palestinian-conflict.jpg",
+                    "details": {
+                      "size": 430391,
+                      "image": {
+                        "width": 2000,
+                        "height": 1225
+                      }
+                    },
+                    "fileName": "israeli-palestinian-conflict.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "How do you analyze the role played by the International Community in this conflict?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "If by International Community we understand those actors who are called because of their strategic-military and economic dimension to play a role, the United States has defended its vision of democracy and freedom by supporting the State of Israel unconditionally in the Middle East. It is certainly a democracy, but this does not mean that excesses are not committed, such as in ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://electronicintifada.net/content/israeli-link-possible-us-torture-techniques/5071"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Abu Ghraib prison",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ". Those called to interrogate Arab prisoners on the condition of their handling of the Arabic language are soldiers who are on contract with Israeli or Mossad military intelligence. ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.democracynow.org/2016/4/7/ex_abu_ghraib_interrogator_israelis_trained"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Interrogations made in the West Bank or in the Gaza Strip",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " fell into reprehensible abuses.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "On the other hand, the Russian Federation, heir to the responsibility of the former Soviet Union and the Red Army, has a balanced role in the region since the Cold War. They helped build the Aswan Dam in Egypt because of the country's strategic importance in terms of its population and culture. Also, it has a significant influence in countries like Iran and Syria.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Europeans play an important role due to the proximity of the conflict in geographical terms. It is Israel's main economic partner and could force it to take action to be respectful of Human Rights. It seems to me that the European Union has the wisdom and clear vision of a position that is in accordance with law, justice and truth of the situation. At this time, I considered that justice and law are on the side of the Palestinian people.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The United Nations whose mission is the maintenance of international peace and security also does play a role. However, ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.nytimes.com/1979/08/18/archives/texts-of-resolutions-242-and-338-resolution-242-nov-22-1967.html"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "resolution 242, and resolution 338",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ", are not complied with, calling for and forcing the withdrawal of the State of Israel from the territories occupied by force in the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.bbc.com/news/world-middle-east-39960461"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "value": "“Six-Day War.”",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": "",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Costa Rica, respectful of International Law, does not comply for example with the Security Council resolution calling for the embassy not to be held before the State of Israel in Jerusalem, as long as there is no conflict settlement. Only two countries in the world do not fulfill this mandate: El Salvador and Costa Rica.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Our country does not fulfill due to a decision of President Luis Alberto Monge, in the first hours of assuming his mandate. It was a personal determination because he had been a ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.upi.com/Archives/1982/05/13/Costa-Rica-moves-its-embassy-back-to-Jerusalem/1763390110400/"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "former ambassador to Israel",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " and was married, at that time, to a lady of Jewish confession.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In the case of El Salvador, ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://books.google.de/books?id=2zeDCgAAQBAJ&pg=PA63&dq=el+salvador+embassy+jerusalem+left+guerrillas&hl=en&sa=X&ved=0ahUKEwidnbe3s6vpAhWIsaQKHTtSDgQQ6AEIKDAA#v=onepage&q=el%20salvador%20embassy%20jerusalem%20left%20guerrillas&f=false"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "it was a more delicate situation",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ". I say this aware of the term I am about to use, out of the complicity of the State of Israel, that supported them to evade and lift an embargo decreed by President Jimmy Carter's policy against the systematic abuses and violations of Human Rights in his fight against the guerrillas.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "How do you analyze the effect of the correlation of internal forces in Israel and Palestine?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Demographics can provide a solution that no one is expecting, at the rate that the Palestinians are going, in democratic terms. One person, one vote. Logically, however, the Israelites are going to stop it and they are not going to give them that representativeness.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "About the correlation of forces, extremism has increased on both sides. The level of frustration, provocations and inaction have led to fundamentalist fanatical groups rising.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The State of Israel, where a coalition of government is democratically chosen, majorities have not been what they were in the past. Labor party would have a different attitude to the Palestinians. On the other side, normally, it is the Palestinian National Authority and Yasser Arafat's Fatah movement that should have all the cards in hand to negotiate on behalf of his people.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Apart of this, we see how the Islamic Republic of Iran has been favoring the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "http://news.bbc.co.uk/2/hi/middle_east/4314423.stm"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Hezbollah guerrillas",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ". They defeated Israel's powerful military force, when they drove them out of Lebanon. The amount of casualties that these group was willing to suffer with attacks and military action was not bearable by the State of Israel.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Another key issue is the nuclear threat. We know well that Israel possesses nuclear warheads, as has been demonstrated in many reports about the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.haaretz.com/.premium-how-israel-s-nuclear-reactor-was-covered-up-1.5351217"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Dimona Atomic Power Plant",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ". Lately, Iran is also looking to develop them more insistently by seeing the critical picture of the region, after the Iraq war.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "What do you think of the Sharon-Bush axis with their policy of targeted killings of Palestinian leaders and what effect does it have on the conflict?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "It is an illegal policy. A State that considers itself respectful for International Conventions under Humanitarian Law (I am speaking of August 12, 1949), can never afford targeted killings that are basically homicides. There is no legitimate defense. It is the resource of the use of force. It is what is known in doctrine as State Terrorism.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.thenation.com/article/archive/sharon-bush-axis-occupation/"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Sharon-Bush is an axis",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " of exception, where even George W. Bush himself is surpassed by the State of Israel and its arrogant prime minister Ariel Sharon. After a meeting in Washington, D.C., Sharon felt that he had enough support to assassinate Ahmed Yassin (1937–2004) and, then, Ábdel Aziz ar-Rantisi (1947–2004). These are truly situations that escape a civilized order.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "However, the day will come when the judges of the Israeli Supreme Court of Justice will evaluate these targeted killings. The SCJ did not shake its hand to condemn Ariel Sharon at the time as responsible for the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.aljazeera.com/indepth/opinion/remembering-sabra-shatila-massacre-35-years-170916101333726.html"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Sabra and Chatila massacre",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ", where 10,000 Palestinians under its tutelage and protection were killed by Christian fascist phalanxes. Nor did they evade its duty when declared the construction of the defense wall illegal.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "Does the Palestinian cause lose leadership?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "It is a leadership that has not given satisfaction to the main claims for 50 years. They have not recovered the lands from which they were displaced and the sense of dignity and national pride. Military asymmetry has left them with reduced possibilities. Within the framework of the International Community, the State of Israel ignores them and does not comply with the mandates of the United Nations. In addition, its representatives suffer from all the evils of Middle Eastern leadership such as corruption and excesses in power, flaws from which Israeli leaders do not escape too.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Yes, leadership has been lost because of that degree of frustration. However, it is what they have and are the legitimate representatives of the Palestinian people. The only leader so far chosen by the Palestinians with the virtues and flaws he may have is Yasser Arafat.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "4PnE1RemBC7RgQ5RNnCPFg",
+                  "type": "Asset",
+                  "createdAt": "2025-11-30T08:19:10.333Z",
+                  "updatedAt": "2025-11-30T08:19:10.333Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Fatah supporters gather in Gaza to commemorate the 13th anniversary of the death of Yasser Arafat (1929-2004). (2017)",
+                  "description": "Fatah supporters gather in Gaza to commemorate the 13th anniversary of the death of Yasser Arafat (1929-2004). (2017)",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/4PnE1RemBC7RgQ5RNnCPFg/17f3eb3b7171371e50255fd25480a7c9/fatah-reuters.jpg",
+                    "details": {
+                      "size": 216092,
+                      "image": {
+                        "width": 960,
+                        "height": 630
+                      }
+                    },
+                    "fileName": "fatah-reuters.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "What is your view on the construction of the Israeli Defense Wall?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "My opinion is of historian. In the past, China wanted to protect itself from the Mongol invasions by building a 3000-kilometer wall. The invaders concentrated on a single part of the wall and, eventually, managed to conquer the country.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Equally, in the time of Emperor Hadrian, who commanded to build a wall separating Scotland from England. The Wall of Hadrian in 122 AD, if you remembers Mel Gibson's film “",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "Brave Heart",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ",” it was not an obstacle for the Scots to attack England.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "With the Berlin Wall, I still remember Walter Ulbricht (1893–1973) saying that it was false that the German Democratic Republic was building it, that a single concrete block would never be wasted from distracting it from the construction of a German worker's house. The reality is that a 1,500-kilometer wall was made that in 1989 no longer stopped the Germans from the GDR to go to the freedom and democracy of the Federal Republic.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The same goes for president Ronald Regan (1911–2004) so-called wall or barrier of the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Star Wars.”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " Reagan initiative was to stop any attempt of ballistic launch. At the end of the Cold War, with the transparency and democracy of Mikhail Gorbachev and the dismantling of the Soviet Union by the Glasnost, it was found that there were submarines of the Soviet Union parked and operational 100 kilometers from the East Coast of the United States, which according to the Central Intelligence Agency, were able to destroy the country. Therefore, there is no such impassable wall.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Building a wall is the acceptance of a failed policy because building a wall prevents exchanges and this escalates the situation. Moreover, as Israel's Supreme Court said last week, it is a wall whose construction is illegal and not on its territory.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The wall on the Palestinian side, Bethlehem, near the Aida refugee camp. Founded in 1950, Aida’s first inhabitants came from 17 villages destroyed in western Jerusalem and western Hebron during the creation of the state of Israel in 1948, what Palestinians call ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“nakba”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ", catastrophe in Arabic. Photograph taken by journalist ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.linkedin.com/in/fab%C3%ADola-ortiz-dos-santos-910313102/"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "Fabíola Ortiz",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ". (2016)",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "What do you think about Ariel Sharon's proposal to remove Jewish settlements from the Gaza corridor and allocate an area of territory to the Palestinians?",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Gaza is not fundamental in historical, cultural and Palestinian identity terms. It is the West Bank the most important territory, in the West River, what the Jews call Judea and Samaria. The discussion is the historical eastern part of Jerusalem, the Holy City, as well as the withdrawal of settlements in the West Bank, but that is not even posed by Ariel Sharon. Gaza's proposal seeks to improve Israel's image in the face of international public opinion. Those are political games.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Time passes and a time will come when neither Ariel Sharon nor Yasser Arafat are going to be here, but the two peoples will continue to need a solution. Two peoples that strive in work and in trade and deserve peace. It is not possible that human beings in this area live in eternal conflict. A different resolution than peace for this problem would be catastrophic. We must think of an agreement that is fair without foreign impositions and by mutual agreement of both sides.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          }
+        ],
+        "nodeType": "document"
+      },
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "uzjxj1sjy89z"
+            }
+          },
+          "id": "73XvraXwudTdYCEjBQE4PY",
+          "type": "Asset",
+          "createdAt": "2025-11-26T08:03:55.000Z",
+          "updatedAt": "2025-11-26T08:03:55.000Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 5,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "The wall on the Palestinian side, Bethlehem, near the Aida refugee camp. ",
+          "description": "The wall on the Palestinian side, Bethlehem, near the Aida refugee camp. Founded in 1950, Aida’s first inhabitants came from 17 villages destroyed in western Jerusalem and western Hebron during the creation of the state of Israel in 1948, what Palestinians call “nakba”, catastrophe in Arabic. Photograph taken by journalist Fabíola Ortiz. (2016)",
+          "file": {
+            "url": "//images.ctfassets.net/uzjxj1sjy89z/73XvraXwudTdYCEjBQE4PY/0ac415403096b81a4cdf9e7ee900bc40/wallbethlehem2016.jpg",
+            "details": {
+              "size": 125720,
+              "image": {
+                "width": 922,
+                "height": 692
+              }
+            },
+            "fileName": "wallbethlehem2016.jpg",
+            "contentType": "image/jpeg"
+          }
+        }
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "uzjxj1sjy89z"
+        }
+      },
+      "id": "2cDlvXBVG1qPkaNRCjNE0m",
+      "type": "Entry",
+      "createdAt": "2025-12-02T08:42:21.916Z",
+      "updatedAt": "2025-12-03T10:40:05.332Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 67,
+      "revision": 10,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "blogPost"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "title": "Chile: From Democratic Transition to Social Outbreak",
+      "slug": "chile-from-democratic-transition-to-social-outbreak",
+      "description": "The different generations of young people, from the dictatorship to the present day, have built with enormous sacrifices the social changes towards the path of “opening the great avenues,” as foretold Salvador Allende in his last speech at the Moneda presidential palace in September 11, 1973. The motto “Chile woke up” is the memory and collective conscience of a society weary of an unjust model. ",
+      "date": "2020-04-20T00:00+01:00",
+      "body": {
+        "data": {},
+        "content": [
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "From 1997 to 2002, I lived in Chile during a special time, when several political exiles started to return in the 90s after the dictatorship that lasted for 17 years. It felt like an awakening moment by which I recognized an important part of my history that had been somewhat blurred. I learned more about my ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://books.google.de/books?id=i-pECgAAQBAJ&pg=PT95&dq=Jos%C3%A9+Antonio+Viera-Gallo+OLIGER&hl=en&sa=X&ved=0ahUKEwjEhMWB0fToAhXQ2KQKHfWMAfkQ6wEILTAA#v=onepage&q=Jos%C3%A9%20Antonio%20Viera-Gallo%20OLIGER&f=false"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "mother",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " and ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "http://carloslizama.com/sobremi/"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "father",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": "'s political activism in the late 60s and early 70s.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "I was a 15 year-old high school teenager having switched from the Costa Rican to the Chilean French Lyceum. I happened to unexpectedly share the classroom with other children of exiles, with whom I lived important events and got to know their own personal stories, having built with every single one of them strong friendship ties. Over the years, I discovered new friends, some with tragic experiences. Disappearances, torture and murders are shocking and traumatic episodes that no family should ever suffer. The cruelty perpetrated in Chile is something that remains hard to understand.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "6sTRKsvpnfdkKoXLvcTSq0",
+                  "type": "Asset",
+                  "createdAt": "2025-12-02T08:49:00.062Z",
+                  "updatedAt": "2025-12-02T08:49:00.062Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "The Museum of Memory and Human Rights ",
+                  "description": "The Museum of Memory and Human Rights was inaugurated on January 11, 2010. The section “Absence and Memory” is a photographic mural with the faces of the victims of the dictatorship. In the screen, people can consult their names and read their stories as recorded by the Truth Commissions report. Photo by Nico Saieh. ",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/6sTRKsvpnfdkKoXLvcTSq0/688f7d6a1ff78c2989be548b983cadbc/memorymuseum.jpg",
+                    "details": {
+                      "size": 575678,
+                      "image": {
+                        "width": 2200,
+                        "height": 1464
+                      }
+                    },
+                    "fileName": "memorymuseum.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "A changing and afraid society",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "heading-4"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "When I arrived in the mid-1997, it was the second government of the coalition called ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Concertación de Partidos por la Democracia.”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " The Christian Democratic party was elected for two consecutive governments – from 90 to 94 with Patricio Aylwin and from 94 to 2000 with Eduardo Frei. This period was known as ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Transition,”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " which was the term used to define the process of adjustment of Chilean society to the new democracy.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The dictator was still present in Chile’s everyday life holding the position of Commander in Chief of the Military until March 1998, when he retired and took a seat as senator for life that was safeguarded by the 1980’s Constitution. There was a great fear in Chilean society. Dreading reprisals, citizens and political representatives did not seek to promote structural changes to the system due to the threats of re-establishing an authoritarian regime.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Suddenly, in October '98, an unpredicted event would occur. Something that many thought would never be possible. Augusto Pinochet had been arrested at a clinic in London, England. The Spanish judges Baltasar Garzón and Manuel Garcia Castellon had in hands an international warrant. It was an Interpol Red Notice against Pinochet requesting his extradition from the United Kingdom to Spain, to try him for crimes against humanity within the ambit of the Operation Condor. This event would mark ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.theguardian.com/world/1999/sep/26/pinochet.chile"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "international jurisprudence",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ".",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Until that moment, all signs had indicated that the dictator would never lose his power and would enjoy impunity and freely live the rest of his life in peace. This whole scenario faded with his arrest abroad. For the families of detained-disappeared and all victims of state terrorism, it was finally some justice for the crimes committed by the tyrant.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "I myself remember the occasion that I gathered with friends at the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "Plaza Italia",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " (today’s renamed ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "Plaza Dignidad",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ") to celebrate Pinochet’s arrest. My memory still recalls the huge number of people there and their happiness. The rally would finish with a violent repression by the police. Over the years, I came to realize that violence had always been there, over and over again. This was one of my first demonstrations and I could immediately notice that the attack had been sparked by the police with their infamous \"guanaco\" or water-launch truck. Then, they would shoot tear gas dispersing the crowd, and, at the end of the day, a few protesters and the policemen would be left in a pitched fight until dawn, leaving behind a trail of destruction and damages in the square and surrounding areas.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "3vCMdedsUYtbQcGYvd5xgu",
+                  "type": "Asset",
+                  "createdAt": "2025-12-02T08:56:13.071Z",
+                  "updatedAt": "2025-12-02T08:56:13.071Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Cartoon by Tony Auth taken from The Tico Times Costa Rica",
+                  "description": "Cartoon by Tony Auth taken from The Tico Times Costa Rica that published in 2014 a series of articles entitled “Pinochet’s arrest remembered” by journalists Norman Stockwell, Peter Kornbluh and Joyce Horman.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/3vCMdedsUYtbQcGYvd5xgu/fc2e85f9349a47e7689ddfde00212bda/141016PinochetCartoon.jpg",
+                    "details": {
+                      "size": 1229320,
+                      "image": {
+                        "width": 1902,
+                        "height": 1290
+                      }
+                    },
+                    "fileName": "141016PinochetCartoon.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "As of today, with the social outbreak of recent months in Chile, this “déjà vu” of police bellicosity has ended up spiraling out of control, causing ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://www.pressenza.com/2019/11/peoples-protests-pass-more-than-a-month-in-chile/"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "human rights violations",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " almost at the same level as back in the dictatorship years. Amnesty International (AI), Human Rights Watch (HRW), United Nations High Commissioner for Human Rights (OHCHR), Inter-American Commission on Human Rights (IACHR) and the National Institute of Human Rights (INDH) have all issued ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://apnews.com/b062271d4fa6fde4b275fd95d72ca4e2"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "full reports documenting the abuses",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " of the authorities.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "During my high school and university years, it was clear to me that the neoliberal economic system been implanted in Chile produced a gap of deep social segregation and inequality. This was easy to visualize having my native Costa Rica as a reference, where a welfare state has been in place for many years. A similar experience happened with other children of exiles, who had lived in different political systems with higher levels of equality and social justice. I remember that this comparison used to be a matter of conversation between my friends and I. By then, we were pretty certain that the country was a time bomb and could explode in a not too distant future if a change was not done.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In 2000, when I started the university, there were the hard-fought elections between the socialist, Ricardo Lagos, and the right-wing of the Independent Democratic Union, Joaquín Lavín. After a tense presidential campaign in which a large part of the young people did not participate, Lagos prevailed by a minimum margin. He inherited the ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Pinochet affair,”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " who had been under arrest in London for a year and a half. The government managed to bring him back by committing that the Chilean justice would prosecute him. Having lasted eight years, this imbroglio did not end in his condemnation.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Nonetheless, the dictator would suffer the betrayals of some of his close politicians and the entire burden of the judicial process until his death, on December 10, 2006, ironically, International Human Rights Day. His passing happened during the beginnings of the second socialist government led for the first time in Chilean history by a woman, Michelle Bachelet.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "2BAbP3Ou4Xudsf7IbZ3PAd",
+                  "type": "Asset",
+                  "createdAt": "2025-12-02T09:19:51.522Z",
+                  "updatedAt": "2025-12-02T09:19:51.522Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 9,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Protest at the called Dignity Square",
+                  "description": "December 13, 2019. Protest symbolizing victims of eye injuries caused by police. The latest report estimates 460 people affected, according to the National Institute of Human Rights (INDH).",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/2BAbP3Ou4Xudsf7IbZ3PAd/7df24d8cdefe96e33107a907ed1ab368/c601e776-aca3-4255-a1f4-e01d7e3fe88f.jpg",
+                    "details": {
+                      "size": 112732,
+                      "image": {
+                        "width": 780,
+                        "height": 1040
+                      }
+                    },
+                    "fileName": "c601e776-aca3-4255-a1f4-e01d7e3fe88f.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "A complex new world order",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "heading-4"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In the international context, the attacks of September 11, 2001, in the United States, the same day as the coup d'état in Chile, 28 years earlier, marked a worsening of international conflicts with effects in all countries. George W. Bush started the wars in Afghanistan and Iraq and imposed a wild free market economy.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Lagos strongly opposed the military aggression in Iraq, and many Latin American governments will move in those years to the left. At the end of the Bush’s tenure in 2008, an acute global economic crisis broke out, resulting in the election for the first time in US history of an African American: Barack Obama.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In the first months of 2002, I returned to Costa Rica with my family. It was a complicated return, since Chile had changed me forever. Shortly after, I would suffer the painful loss of my mother in 2003. Despite this, I would firmly pursue my journalism studies and would graduate in 2005. Before graduating, I had already experience in building websites (a skill that I learned on my own) and I created a political website for a group of Costa Rican intellectuals, who viewed with concern the world panorama and the future at that moment. I took this opportunity to publish my first independent journalistic pieces.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Meanwhile, in Chile, the neoliberal elite praised its own system with the force of the private media. Internationally, it was seen as a ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“successful model.”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " Nevertheless, the first student marches dated from 2006 proved this prosperity was cracking and did not include the overall society. Named “The Penguin Revolution” (due to the student's uniforms in Chile), the rallies claimed for a free and quality education. This first wave of demonstrations, gradually gained strength over the years and added other discontented groups and movements.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "An incomplete transition to democracy",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "heading-4"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“Concertación",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ",",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " the political coalition that had promised to bring joy and that in fact achieved certain important reforms, was unwilling to deepen the changes to the exclusionary economic model. With such a complex reality in those early years, Pinochet's arrest could have marked a golden opportunity, even, for changing the dictatorship's Constitution. The coalition and its leaders worn away, without renewing their political figures and ideas, eventually causing strong divisions and fragmentation that allowed to the right to access power on two occasions.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In the 2010 general election, for the first time since the return to democracy, the winner was the center-right candidate of the National Renewal party, Sebastián Piñera. Both during his first term and nowadays, he did not possess the political wisdom to perform a modern political project in the style of the European center-right. Due to commitments with sectarian political figures, especially in its second government, the Chilean right has brought back the tragedy of human rights violations and crimes of the dictatorship, making its future democratic projection very difficult.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "On the other hand, the slow and late ",
+                "nodeType": "text"
+              },
+              {
+                "data": {
+                  "uri": "https://english.elpais.com/elpais/2015/01/21/inenglish/1421854633_536333.html"
+                },
+                "content": [
+                  {
+                    "data": {},
+                    "marks": [],
+                    "value": "reform of the electoral system",
+                    "nodeType": "text"
+                  }
+                ],
+                "nodeType": "hyperlink"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": ", which only established automatic voting in 2012 and ended the binomial in 2018, exposed the fragile democratic culture. In the last electoral process that Piñera won, there was more than 50% abstention. Having a large part of the population excluded from the electoral system for years, the outcome was unsurprising.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In addition to this, the well-known cases of corruption that have involved the entire political and business spectrum in the last 10 to 15 years generated distrust and discredit among society. The forge of an economic system that allowed large companies to control essential resources and services added to a historical accumulation of debts to citizens, became the catalysts for the strong Chilean social outbreak of October 14, 2019.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "value": "Witnessing the transformation",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "heading-4"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "I visited the country before and after the social outbreak: in January 2017 and later in December 2019. This provided me a clear picture of the situation in Chile. The idea of ​​my first trip was to settle there. This did not happen and I returned to Costa Rica. I could already see that the social situation had deteriorated even more. The high cost of living coupled with the skyrocketing rise in the house rents left the population with an ever shrunk purchasing power.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Likewise, I realized that there was an increasing job instability and low wages, as well as a regulatory framework that remained weak to protect workers. These factors, in addition to the high crime rates that the country was experiencing, revealed to me that Chile was at the brink of the explosion of the time bomb that we had envisaged years before.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In December last year, I returned with my wife, who is also a journalist. We witnessed the energy and vibrant strength that was emanating from the citizen movement. The society was effervescent and demonstrated with countless artistic and cultural expressions all over the country. Walking down the streets of Santiago, we appreciated the magnitude of the protests and their demands. We could feel a great consensus among people that there ought to be a change in the \"status quo\".",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "641xVAMa8BwzrvMeXYrhov",
+                  "type": "Asset",
+                  "createdAt": "2025-12-02T09:00:54.098Z",
+                  "updatedAt": "2025-12-02T09:00:54.098Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Feminists marching and singing",
+                  "description": "On December 13, 2019, I went to Plaza Dignidad to one of the demonstrations that were taken place every Friday since the social outbreak started.",
+                  "file": {
+                    "url": "//videos.ctfassets.net/uzjxj1sjy89z/641xVAMa8BwzrvMeXYrhov/37bb026c3e88f679026b557280d3b67d/movimientofeministachile.mp4",
+                    "details": {
+                      "size": 6688722
+                    },
+                    "fileName": "movimientofeministachile.mp4",
+                    "contentType": "video/mp4"
+                  }
+                }
+              }
+            },
+            "content": [],
+            "nodeType": "embedded-asset-block"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "Chile is experiencing a revolution that has had an impact beyond its borders. The originality and strength of the feminist movement that crossed boundaries has been admirable. Many Chilean friends living abroad, were just as curious as us to travel and bear witness to what was happening in the country. It was heart-warming to meet several of them in the capital Santiago.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "We spent somedays in the harbor town of Valparaíso, another epicenter of strong demonstrations and considerable police repression. We saw the struggle on its hills. A large graffiti that could be seen from far away stamped in capital letters ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“NEW CONSTITUTION,”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " which is the main demand of the people. Inside a community garden, a discreet message said ",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "value": "“sowing revolution, cultivating freedom.”",
+                "nodeType": "text"
+              },
+              {
+                "data": {},
+                "marks": [],
+                "value": " The streets of all Chile are covered with the claims of the outraged citizens.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "In our summer journey, we headed to the remote northern town of Chile, Iquique, where the desert meets the Pacific ocean, in the Tarapacá region. Over there we saw again the informal street vendors like in Santiago and Valparaíso. They were profiting from the sales of attractive souvenirs that recalled the revolution in progress. We also walked by painted walls with graffiti and artistic pieces screaming for their rights with indignation. The regional Tarapacá government building was closed and had damages in its walls and windows. The rage of the citizens was clear against everything that represented or reminded the political and governmental authorities.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          },
+          {
+            "data": {},
+            "content": [
+              {
+                "data": {},
+                "marks": [],
+                "value": "The Piñera government has had a totally erroneous and disastrous handling of the crisis. The global pandemic of the new coronavirus that had recently forced countries to impose lockdown measures is likely to give the president a break, a pause. It would be a mistake though to think that after the pandemic everything could continue the same. After months of social resistance in which people have had to endure brutal repression and that national media proved unable to report truthfully and impartially, the determination and willpower of the citizen movement for change is unstoppable.",
+                "nodeType": "text"
+              }
+            ],
+            "nodeType": "paragraph"
+          }
+        ],
+        "nodeType": "document"
+      },
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "uzjxj1sjy89z"
+            }
+          },
+          "id": "VTpjqRedBLFitPyQ7H1wQ",
+          "type": "Asset",
+          "createdAt": "2025-12-02T08:40:49.758Z",
+          "updatedAt": "2025-12-02T08:40:49.758Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 7,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Artistic expressions at the Gabriela Mistral Cultural Centre",
+          "description": "Artistic expressions multiplied throughout Chile during the social uprising. The Gabriel Mistral cultural center and its walls were transformed into a beautiful expression of artistic protest with collages, graffiti, illustrations, among other art techniques used.",
+          "file": {
+            "url": "//images.ctfassets.net/uzjxj1sjy89z/VTpjqRedBLFitPyQ7H1wQ/aee5206fdee03c4538b7e629c1886df1/Chile_Revolucion_IMG_9251-1-scaled.jpg",
+            "details": {
+              "size": 1639886,
+              "image": {
+                "width": 2560,
+                "height": 1707
+              }
+            },
+            "fileName": "Chile_Revolucion_IMG_9251-1-scaled.jpg",
+            "contentType": "image/jpeg"
+          }
+        }
+      },
+      "images": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "6394IvkQMrzIfc56y5GoA0",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:15:59.195Z",
+                  "updatedAt": "2025-12-03T10:15:59.195Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "New Constitution",
+                  "description": "Hills of Valparaíso, covered in graffiti demanding a New Constitution.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/6394IvkQMrzIfc56y5GoA0/8ea5522f7e42e671eb68a4f8876831a6/img01.jpg",
+                    "details": {
+                      "size": 195152,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img01.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "1sygAm4cJypLNL6FAazMf7",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:17:55.618Z",
+                  "updatedAt": "2025-12-03T10:17:55.618Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 6,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "RAGE",
+                  "description": "A building painted with the word “RAGE!” in capitals.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/1sygAm4cJypLNL6FAazMf7/fc2154f79d2cf20c68d0aaaaa7cce801/img02.jpg",
+                    "details": {
+                      "size": 115896,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img02.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "19umhS6x6Rf7PopHmSuBlp",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:18:51.752Z",
+                  "updatedAt": "2025-12-03T10:18:51.752Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "José Vergara",
+                  "description": "A young boy named José Vergara who suffered from schizophrenia disappeared by the police on September 13, 2015.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/19umhS6x6Rf7PopHmSuBlp/d7d7930d70848c10eb89b5a005809933/img03.jpg",
+                    "details": {
+                      "size": 162189,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img03.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "2IkugBIaUiKnKz7HKDFPWy",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:19:37.814Z",
+                  "updatedAt": "2025-12-03T10:19:37.814Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "There is no peace without justice",
+                  "description": "Graffiti: “There is no peace without justice.”",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/2IkugBIaUiKnKz7HKDFPWy/9f519de80aa397b8734675fd956b79b8/img04.jpg",
+                    "details": {
+                      "size": 124416,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img04.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "3aTDUlUJ7qviMBbLzpYVuw",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:20:19.312Z",
+                  "updatedAt": "2025-12-03T10:20:19.312Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Regional Tarapacá government building",
+                  "description": "Regional Tarapacá government building closed and damaged.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/3aTDUlUJ7qviMBbLzpYVuw/60971d191dab463c520160c03a2e478e/img05.jpg",
+                    "details": {
+                      "size": 126872,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img05.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "tBnLrMYPbg1gx2Hs1Q00I",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:22:58.386Z",
+                  "updatedAt": "2025-12-03T10:22:58.386Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "The Gabriel Mistral cultural center ",
+                  "description": "The Gabriel Mistral cultural center and its walls",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/tBnLrMYPbg1gx2Hs1Q00I/91fc48e64a8c2cc57eda6ce889bb1037/img06.jpg",
+                    "details": {
+                      "size": 162110,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img06.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "1UOaGspPAFP3z2X1O5aX4s",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:27:12.123Z",
+                  "updatedAt": "2025-12-03T10:27:12.123Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 18,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Protest artwork at the Mapocho River",
+                  "description": "Protest artwork on the walls along the Mapocho River.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/1UOaGspPAFP3z2X1O5aX4s/92d46a65c26d4d2c09e656e3e752279c/img07.jpg",
+                    "details": {
+                      "size": 198637,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img07.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "3Z1tNKSfVuWtZefC59oOZd",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:28:58.825Z",
+                  "updatedAt": "2025-12-03T10:28:58.825Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 9,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "New Constitution",
+                  "description": "Protest artwork on the walls along the Alameda avenue.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/3Z1tNKSfVuWtZefC59oOZd/9b79506f80f8e14ee37ef8d9bdc0086f/img08.jpg",
+                    "details": {
+                      "size": 159197,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img08.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "1QVovjCZmumwmgHt9ACtbv",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:13:59.930Z",
+                  "updatedAt": "2025-12-03T10:13:59.930Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 14,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Constituent Assembly",
+                  "description": "Graffiti on the Mapocho River demanding a Constituent Assembly.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/1QVovjCZmumwmgHt9ACtbv/27de5451d1c3e06a2f60ee40bfc9a399/carousel_img09.jpg",
+                    "details": {
+                      "size": 198802,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "carousel/img09.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "6JqBzuTThJyu6iGkhmQA0c",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:34:04.065Z",
+                  "updatedAt": "2025-12-03T10:34:04.065Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 10,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Piñera resign now",
+                  "description": "Piñera resign now graffiti",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/6JqBzuTThJyu6iGkhmQA0c/4063a006fe90e01abfe51f7c58a28398/img10.jpg",
+                    "details": {
+                      "size": 175100,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img10.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "724e8um3RJBWUJo1wewx73",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:35:42.654Z",
+                  "updatedAt": "2025-12-03T10:35:50.063Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 12,
+                  "revision": 2,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Chile woke up",
+                  "description": "A graffiti with the motto “Chile woke up” on the Mapocho River.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/724e8um3RJBWUJo1wewx73/c5baa6235905ad98190dd1d6d8ffdd79/img11.jpg",
+                    "details": {
+                      "size": 234827,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img11.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "5L2z0sVpgyhxnvLNsWBmGL",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:39:14.829Z",
+                  "updatedAt": "2025-12-03T10:39:14.829Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Matapacos dog",
+                  "description": "The dog \"matapacos\", a symbol of the people in the protests in Chile because of a dog that joined in defending those who were protesting.",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/5L2z0sVpgyhxnvLNsWBmGL/c797269e7247389f55e3e0746de2aaa7/img12.jpg",
+                    "details": {
+                      "size": 133764,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img12.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "68RErZcz4g7TAqSNuz1mm1",
+                  "type": "Asset",
+                  "createdAt": "2025-12-03T10:39:58.409Z",
+                  "updatedAt": "2025-12-03T10:39:58.409Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "The Gabriel Mistral cultural center",
+                  "description": "The Gabriel Mistral cultural center and its walls",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/68RErZcz4g7TAqSNuz1mm1/d631fe18ff5f389b7e212f246ea6a095/img13.jpg",
+                    "details": {
+                      "size": 236698,
+                      "image": {
+                        "width": 800,
+                        "height": 600
+                      }
+                    },
+                    "fileName": "img13.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "uzjxj1sjy89z"
+        }
+      },
+      "id": "P1J3ykFqOW8lo0ViR26co",
+      "type": "Entry",
+      "createdAt": "2025-11-30T12:46:53.875Z",
+      "updatedAt": "2025-12-01T07:15:10.576Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 46,
+      "revision": 9,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "blogPost"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "title": "Gaza: Relieving the minds of a trapped society",
+      "slug": "gaza-relieving-the-minds-of-a-trapped-society",
+      "description": "Experiences of the psychoanalyst and psychodramatist Ursula Hauser in 2004, after six years of work in Gaza, Palestine. She applied and taught her psychodrama method as therapy for the people.",
+      "date": "2004-09-06T00:00+01:00",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "14O9Ju0Ry4Hn5HmWTnFveX",
+                  "type": "Asset",
+                  "createdAt": "2025-11-30T12:41:56.499Z",
+                  "updatedAt": "2025-11-30T12:41:56.499Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 6,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Ursula Hauser and Maja Hess in reportage of the Swiss Radio and Television",
+                  "description": "Ursula Hauser and Maja Hess in reportage of the Swiss Radio and Television. Image taken from the film “Flowers in the rubble” by Franziska Schaffner. (2017)",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/14O9Ju0Ry4Hn5HmWTnFveX/45e06fb1c0c01adb614c5f6495d7cb6b/1485854944.jpg",
+                    "details": {
+                      "size": 173401,
+                      "image": {
+                        "width": 1280,
+                        "height": 720
+                      }
+                    },
+                    "fileName": "1485854944.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "In August 2004, I interviewed the Swiss psychoanalyst and psychodramatist Ursula Hauser about the Israeli-Palestine conflict. She had residence in both San José, Costa Rica and Zurich, Switzerland. At that time, difficulties to access the conflict zone was a commonplace. Due to her humanitarian work with ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.medicointernational.ch/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "“medico international”",
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "data": {}
+                  },
+                  {
+                    "nodeType": "text",
+                    "value": ",",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": " she had access to the area and could bear witness to what was happening.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "We held the conversation in her Training Center in Psychoanalysis called ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“Itari,”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " an indigenous word meaning ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“where the winds are born and where they encounter” ",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "in ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "Náhuatl.",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " This center is closely linked to its functions in different universities such as the University of Costa Rica (UCR) and the Independent University, a private institution.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "With a vast international working experience in Cuba, Nicaragua, Bolivia, El Salvador, Uruguay, México and Palestine, Hauser holds a PhD in Psychology from the University of Klagenfurt, Austria and a Bachelor from the University of Zurich. During the Cold War, she helped South American exiles and learned from them about the Latin-American reality. ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“Chileans and Argentinians were our teachers, due to their sad realities. I learned a lot from their experience.”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Currently, she is promoting ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.fundacionursulahauser.org/ingles"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "psychodrama projects in different parts of the world through a foundation",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": " registered in his name.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "blockquote",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "paragraph",
+                "data": {},
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "“When we ask in the group, -what animal would you like to be?-, totally in a fantasy world, of course! Everyone wants to be birds. It represents freedom. Let's be birds!”",
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "data": {}
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What is your personal experience in Gaza?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "If I hadn't worked in El Salvador, if I hadn't gone to Nicaragua, if I hadn't been with my Uruguayan partner who was tortured and if I hadn't had a militant political compromise, I would have never gone to Gaza. It's very heavy! If you're not prepared, you can get scared. It's like they say, a big jail. When you enter through the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.theguardian.com/world/view-from-jerusalem-with-harriet-sherwood/2011/feb/10/gaza-palestinian-territories"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Erez checkpoint",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ", images of concentration camps come to mind. It is very strong the impact of the Israeli militarization.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "On a personal level, I had a political and intimate preparation in Latin America. I don't panic easily. I have known the terrible economic poverty of refugee camps, where people are psychologically affected by terrible trauma. One sees children with hatred in their eyes, also towards us who come from outside.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The most important thing is that I don't go alone. I would never go alone! These group jobs are a burdensome. You get depressed. I'm going with a Swiss colleague, ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.medicointernational.ch/wir-ueber-uns/vorstand.html"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Maja (Hess)",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ", with whom we also work in El Salvador. She is the current president of the non-governmental organization (NGO) that supports this work called ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“medico international”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": ".",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "How was your humanitarian work in the Gaza Strip?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The first time I went to Palestine was in the year 1998. My partner Maja was before, in the first Intifada in the year 1989. She speaks Arabic and I don't. We went together after receiving a request from people who wanted to learn the method we taught about psychodrama.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Culturally, we had to see first if the method was compatible with Islam since this is a system in which you play with your own body touching yourself. Women and men invert roles. I am not a specialist, but we know that their religion is very restrictive for women. They are severely punished, for example, if they look directly into the eyes of a man who is not her husband.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "We went at first to Gaza, then to Bethlehem, Ramallah, Nablus and Jenin. We experienced with different groups to see if the method would work. It turned out great!",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "We have seen what we now systematize in Gaza. All this anger in the people and how they can resist this situation of total imbalance as the Intifada: Stones against tanks! On a psychological level, this condition of how to endure feelings of helplessness and humiliation, it is difficult. If ourselves feel headache, stomach and psychosomatization, you could imagine them who live there permanently.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "For example, if someone says that it feels rage, I ask -How do you feel it?-. So, the person may discharge this rage with a bat or a stick against something to release the negative energy. What this means is that a person that keeps negative and aggressive energy towards oneself, could get sick and it's a big danger. If suicide was not forbidden by Islam, we would surely have massive suicides because there is a lot of depression and psychosomatization.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "In those six years, after experimenting and evaluating the method, it was their desire that we continue to teach them this therapy. We made the decision to do it in the ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://gcmhp.ps/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Gaza Community Mental Health Programme (GCMHP)",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ", where ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.nytimes.com/2013/12/19/world/middleeast/eyad-el-sarraj-psychiatrist-who-fought-for-rights-of-palestinians-is-dead-at-70.html"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Eyad El-Sarraj (1944−2013)",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": " is the director. This center is the only one in all of Palestine where psychologists, psychiatrists, nurses, among many other health professionals, can be trained.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What exactly is psychodrama?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Psychodrama is a group method where participants express through gestures and acting a theatrical scene of their daily conflicts. It is an exercise of self-management that needs someone who listens and interprets the phenomena or events that are experienced in the group and that facilitates deepening. This methodology helps groups to develop their own dynamic so they can continue to work even without my presence. The main objective is to offer them a tool that can be used to overcome the traumas caused by the extreme violence and terror that they suffer in the place where they live.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "You are one of the few people who have access to Gaza. There is strict control. Is it this situation real?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "We have luck! Maja and I, don't let them so easy to get rid of us. If they tell us that we cannot enter, we use our Swiss passports, we use our medical and psychoanalyst titles, humanitarian professions, and say that we do not go in a political mission. They have no reason or legitimacy to forbid the entrance. Many people from organizations like UNICEF and UNESCO are not allowed to enter and they wait in Jerusalem until they get the pass. This is a pure manifestation of power and this is what the Israelis are doing with this wall. It is to put fear in people's heads so that they discard going to Gaza.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "An advantage we have is that one of our colleagues in the NGO is Jewish and very critical of the Sharon government. He gave us access to the Israeli embassy in Switzerland and convinced them that -they have to let us in, that we are neither politicians, nor this, nor that.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Currently, no Jews can enter Gaza. Even a Jewish organization called ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.phr.org.il/en/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "“Doctors for Human Rights”",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ", who have been working hard on the Strip and who are against Sharon, are not allowed in. They are around 2,000 people, mostly left-wing doctors, who now suffer tremendous persecution, and many have lost their jobs in institutions. Its founder is a ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://ruchamamarton.com/biography/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "medical woman named Ruchama Marton",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". In Europe there is a whole movement for her to be proposed for the Nobel Peace Prize.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Another important point, and that you mentioned, it is that they don't let journalists to enter either. They don't want information coming out of what's going on. Nevertheless, there is the advantage of new technologies like the Internet and even the cell phones that I hate, and that serve a lot to counteract this situation.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "How do the people you know deal with the situation in Gaza and in the camps?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "It's terrible, it's a human catastrophe! Luckily, still we don't have to talk about genocide, but it could come to that. It is a project of elimination at all levels. They steal their land and water, which is one of the serious problems of the conflict.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "There are Jewish settlements, which are common throughout all the territory of Palestine. These must be seen as military fortresses. There, live the most fascist and radical people of Israel. For example, you know what these people do. The Palestinians have wells from which they draw water, so they steal and electrify them by surrounding with barbed wire. In the same way, it happens with the highways that they control the communication routes.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Another example we know are the women who are social workers. They labor in the refugee camps and come from Rafah, which is next to Egypt. The situation in this area is extreme and terrible. It was from this zone where the first Intifada began. Palestinians in that camp are the most radical ones. They believe that with weapons they will achieve something and unfortunately many young children want to be a martyr, because they see no future.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Imagine that to the present day they have almost nothing to eat. The problem of lack of water is serious too. For example, the United Nations trucks can no longer enter with their water and food. They were supposed to fulfil this commitment to supply the population with the minimum.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Many of the Refugee Camps are from 1948 and after 1967. It is the dramatic story of the Palestinian people. They were expelled and these poor people had nothing to do with the Holocaust.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "About the Holocaust. Could we say that the Jews went from being victims to victimizers and that psychologically they have identified with those who were their oppressors?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "At that point I am very prudent. I think that every phenomenon must be seen in its own historical context. The Holocaust made by the Nazis against the Jewish people is unique in its form, cruelty, anti-Semitic and racist ideology.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "It seems to me that is better to explain today’s events highlighting the words of a Jewish Austrian ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.nytimes.com/1988/11/24/obituaries/erich-fried-67-dead-a-poet-and-translator.html"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "writer named Erich Fried (1921-1988)",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". He wrote that the utopia of the Jewish people was to be able to live in freedom. However, now they have become jailers themselves. They have imprisoned the Palestinians. There maybe we could see a change of role, an identification with their aggressor, without saying that they act like Nazis, because there is the sensible limit of anti-Semitism.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Unfortunately, at the moment, in terms of this ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“War on Terror”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " between the good and the bad, by a political opportunism to justify all kinds of actions, it looks complicated. They demonize as terrorists all the Arabs and Palestinians, something that is very serious.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "43j41tVxyUrxlGN8JgVr3k",
+                  "type": "Asset",
+                  "createdAt": "2025-11-30T12:43:35.638Z",
+                  "updatedAt": "2025-11-30T12:43:35.638Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 5,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "Building lies destroyed due to “cleaning” for the wall",
+                  "description": "Building lies destroyed due to “cleaning” for the wall. A family makes its life next to what was its home. Photo courtesy of Ursula Hauser. (2004)",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/43j41tVxyUrxlGN8JgVr3k/4ff2b2cfedf9243138dcd6b1c6a59ee5/Imagen-143.jpg",
+                    "details": {
+                      "size": 1442485,
+                      "image": {
+                        "width": 1600,
+                        "height": 1200
+                      }
+                    },
+                    "fileName": "Imagen-143.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What meaning does the wall have psychologically and socially for the inhabitants of Palestine?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "I remember when the Berlin Wall fell. Everyone was happy and jubilant in the Western world. For me, this wall is similar to the one on the U.S.-Mexico border, which is built because of the discrimination towards Mexicans. In this case, it is that of the Jews towards the Palestinian Arabs, because they are seen as inferior.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "If you go from the West side of Jerusalem to the East side, social differences are evident and abysmal. They want to divide the city with this wall. Something that is very serious, since there are intermixed Jews, Christians and Arabs. On the top of this, it's a historic city for humanity. If they built this barrier inside, they would destroy it.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "In the Gaza Strip, we can see clean-up on both sides. Cleaning means destroying everything that obstructs the construction of the wall such as houses and apartments buildings where many Palestinians live. They become homeless. First, they throw some grenades to bring down the buildings, and then, they pass with the tanks and machinery. We haven't been able to see it up close, because it’s dangerous.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This must be stopped. This wall wants to separate two worlds, where one is supposedly good and the other bad. Children on both sides grow identifying with this image that they want to impose on them. Palestinian children identify themselves as bad and poor. They do not see a future and they believe is better to become a martyr so that in heaven they will be rewarded.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Here is where our work is fundamental to counteract that image and open up a space for them to be setup as humans. You see little ones with a lot of hate reflected in their faces and eyes. Of course, all this madness has very serious psychological consequences. Nonetheless, these suffered and resilient people have an impressive and strong cultural identity. For example, amid the rubble left by tanks, the little they have to eat is shared. People sit in a circle. It is a collective structure of solidarity and assistance.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Gaza is a prison because they control the sea on one side, and on the other, they control the exit to Egypt. Numerous intellectuals can no longer leave. They are not allowed. They want to isolate them. Everything is already hermetically closed with these checkpoints of Erez and Rafah. Then, in the West Bank they are doing the same. Building a wall around this whole part that would be the Palestinian autonomous state, which is the old project. This is all like a dismembered body. There's a wall around Nablus, all this is for greater control.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Are there several walls?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Yes, there are several.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "4LuO9gkbRCH5EZ3rNw1ew9",
+                  "type": "Asset",
+                  "createdAt": "2025-11-30T12:45:04.305Z",
+                  "updatedAt": "2025-11-30T12:45:04.305Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 4,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "A section of the wall",
+                  "description": "A section of the wall. Photo courtesy of Ursula Hauser. (2004)",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/4LuO9gkbRCH5EZ3rNw1ew9/6aaac32369ddb606049871535611adfe/Imagen-141.jpg",
+                    "details": {
+                      "size": 978391,
+                      "image": {
+                        "width": 1600,
+                        "height": 1200
+                      }
+                    },
+                    "fileName": "Imagen-141.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "The International Court of The Hague and the Supreme Court of Israel have forbidden them to continue with this. Do you think they're going to stop or will they keep building?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "I'm sure, and in 10 days I'll see, that they will still be building. It is like in the dictatorships of South America, like Pinochet in Chile. There may be laws, but they are never respected. They do whatever they want.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What do you think of Sharon's proposal to withdraw settlements from Gaza?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "I don't think they're going to withdraw. Sharon's plan has met with much opposition in her own party, Likud. If they really do, they're not going to leave anything consumable in those lands. They even have a project to take the water from the sea across the border with Egypt.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Regarding this issue, our colleagues said that if they withdrew, new conflicts would arise. For example, Egypt occupied this land before 1948. They are Arab brothers, and, unfortunately, we know that among brothers there is sometimes hatred if one has more power than the other.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Another problem would be the contradictions, conflicts and lawsuits within the Palestinian different political forces. The Palestinian Liberation Organization (PLO) has no authority in Gaza, yet Arafat managed to regain respect, because he did not go into exile.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "I agree with ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.phr.org.il/en/dr-ruchama-marton-remembers-dr-eyad-al-sarraj/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Eyad al-Sarraj who was in jail for being against Arafat",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ", that the way it is being led is not appropriate, there is much corruption. However, now with all this war of the second Intifada, and he resisting without leaving, he has gained more sympathy.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "About this Israeli policy of the targeted assassinations of leaders that have particularly affected Hamas. Has this weakened the leadership of this group?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Fundamentalism is a terrible danger on all sides. Hamas does not have a vision of the future. They have training camps on the beaches. We sometimes go to walk to the beach at 6 am and there are the little ones training militarily. This group has money and schools and provide food to them.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Notice that it was ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.washingtonpost.com/news/worldviews/wp/2014/07/30/how-israel-helped-create-hamas/"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "the Israelis themselves who once financed this group",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": ". I do not know if the strategy of war is so perverse and sophisticated or if they have not been able to calculate the dimensions of the danger that comes from there dialectically against them.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "We would like that this method we use can also be not only for doctors but for teachers as well. This will help the children to learn that there is not only Hamas. It is a strong organization, but it seems to have been weakened with the killing of its leaders.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "embedded-asset-block",
+            "data": {
+              "target": {
+                "metadata": {
+                  "tags": [],
+                  "concepts": []
+                },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "uzjxj1sjy89z"
+                    }
+                  },
+                  "id": "36Q7Aibu1QxN749iWyFng4",
+                  "type": "Asset",
+                  "createdAt": "2025-11-30T12:46:06.764Z",
+                  "updatedAt": "2025-11-30T12:46:06.764Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 4,
+                  "revision": 1,
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "title": "The psychodrama group",
+                  "description": "The psychodrama group. Photo courtesy of Ursula Hauser. (2004)",
+                  "file": {
+                    "url": "//images.ctfassets.net/uzjxj1sjy89z/36Q7Aibu1QxN749iWyFng4/24ec50fcb3af312c807eefdf3a1ede1f/Imagen-068.jpg",
+                    "details": {
+                      "size": 1005993,
+                      "image": {
+                        "width": 1600,
+                        "height": 1200
+                      }
+                    },
+                    "fileName": "Imagen-068.jpg",
+                    "contentType": "image/jpeg"
+                  }
+                }
+              }
+            },
+            "content": []
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What can you tell me about the psychodrama group? Is this method supposed to be a tool for them to use in the future?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "It is our desire and utopia. Give them a good training in psychodrama to multiply it. It takes years. It is a complicated method and the theory also limits. This group of 13 people who are going to graduate are eight women and five men. With them we have done four courses, each one on a full week. The first was in July last year (2003), then in April this year (2004), then in June and now in August.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "This has been a therapeutic space for these people. They are doctors, psychiatrists, who constantly give support to others. They are traumatized. The advantage is that at the same time they are learning the method while they are in treatment. We have a plan to return next year, where we will accompany and supervise them in their respective action centers. They are going to play the role that I have right now.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Another very special group to which I am committed, as I mentioned to you before, are these women who are social workers. They are in the refugee camps. In addition to their struggle to survive, there is a struggle for cultural changes. This ranges from whether you want to put the veil to being able to choose who they want to marry.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "All these colleagues have made a tremendous effort to become professionals. Many are not married. It is difficult to be both. This group of women who are fighters, heroines, smiling women and life bearers, is very interesting. They want to use this war situation for cultural changes as in Nicaragua with feminization, so that they can get out of the pre-established roles.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "What is the situation of schools and universities?",
+                "marks": [
+                  {
+                    "type": "bold"
+                  }
+                ],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "It is a miracle! They work! I don't know how! For example, in this training center where I work, it's fantastic, because it has not dropped neither a bomb nor has there has been military attacks.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "In Rafah’s camp, there are schools that are very close to where they build the wall. I get goosebumps, just think about it. You hear permanently the noises. You never know if they come to clean. That's where we realize a wonderful factor of the human being. The ability to adapt. These children normally go, calmly, as if these noises did not exist. An important project that we are working on is to support teachers with psychodrama to make a counterweight to Hamas schools.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Another major international group that is working there, is one of women called ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“Women Empowerment Movement”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": " or ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": "“Women's Movement”",
+                "marks": [
+                  {
+                    "type": "italic"
+                  }
+                ],
+                "data": {}
+              },
+              {
+                "nodeType": "text",
+                "value": ". These women can sometimes travel to Europe. There is a lot of exchange and they also support teachers quite a bit.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "We want to give this support thinking about the human, to strengthen the identities of these children, to tell them that weapons are not the only solution to their problems. We want to give them affection, tell them that there is not only hatred.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "With psychodrama which is like a game, it is theater, it is fun, we want them to play roles, recreate and entertain themselves. It is playing with fantasy, because if there is something they cannot kill is imagination. They can drive people crazy, but they can’t take away their imagination.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "For example, when we ask in the group, -what animal would you like to be?-, totally in a fantasy world, of course! Everyone wants to be birds. It represents freedom. Let's be birds!",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Here an interview with Hauser and complete report in this link from ",
+                "marks": [],
+                "data": {}
+              },
+              {
+                "nodeType": "hyperlink",
+                "data": {
+                  "uri": "https://www.srf.ch/sendungen/dok/die-latente-bedrohung-ist-in-gaza-immer-spuerbar"
+                },
+                "content": [
+                  {
+                    "nodeType": "text",
+                    "value": "Schweizer Radio und Fernsehen (SRF)",
+                    "marks": [],
+                    "data": {}
+                  }
+                ]
+              },
+              {
+                "nodeType": "text",
+                "value": " about her work.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "uzjxj1sjy89z"
+            }
+          },
+          "id": "2Y5GtlEIsV0rs0nUdTddW6",
+          "type": "Asset",
+          "createdAt": "2025-11-30T12:39:25.229Z",
+          "updatedAt": "2025-11-30T12:39:25.229Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 5,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Gaza Community Mental Health Programme",
+          "description": "Guided by the principles of justice and human rights, Gaza Community Mental Health Programme provides inclusive, integrated, and specialised community mental health services in Palestine. Photo courtesy of Ursula Hauser. (2004)",
+          "file": {
+            "url": "//images.ctfassets.net/uzjxj1sjy89z/2Y5GtlEIsV0rs0nUdTddW6/980a079bfbb153a4a355bf519c9ac4ab/Imagen-022.jpg",
+            "details": {
+              "size": 1201635,
+              "image": {
+                "width": 1600,
+                "height": 1200
+              }
+            },
+            "fileName": "Imagen-022.jpg",
+            "contentType": "image/jpeg"
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,20 +1,26 @@
 'use client';
 
-import {
-  LayoutGroup,
-  motion,
-  useReducedMotion
-} from 'motion/react';
+import { LayoutGroup, motion, useReducedMotion } from 'motion/react';
 import { useMemo, useState } from 'react';
 
 import type { BlogPost } from '@/contentful/blogPosts';
+import { useLanguage } from '@/i18n/LanguageContext';
+import type { BlogTopic } from '@/i18n/types';
 import { getBlogMetadata } from '@/lib/blogMetadata';
 
 import { BlogPostCard } from './BlogPostCard';
 import { ToggleGroup, ToggleGroupItem } from './ui/toggle-group';
 
+function isAvailableTopic(
+  topic: string,
+  availableTopics: BlogTopic[]
+): topic is BlogTopic {
+  return availableTopics.some((availableTopic) => availableTopic === topic);
+}
+
 export function BlogPostCards({ blogPosts }: { blogPosts: BlogPost[] }) {
-  const [activeTopic, setActiveTopic] = useState('All topics');
+  const { t } = useLanguage();
+  const [activeTopic, setActiveTopic] = useState<'all' | BlogTopic>('all');
   const shouldReduceMotion = useReducedMotion();
   const postsWithMetadata = useMemo(
     () =>
@@ -27,11 +33,12 @@ export function BlogPostCards({ blogPosts }: { blogPosts: BlogPost[] }) {
     new Set(postsWithMetadata.flatMap(({ metadata }) => metadata.topics))
   ).sort((a, b) => a.localeCompare(b));
   const visiblePosts =
-    activeTopic === 'All topics'
+    activeTopic === 'all'
       ? postsWithMetadata
       : postsWithMetadata.filter(({ metadata }) =>
           metadata.topics.includes(activeTopic)
         );
+  const topicOptions: ('all' | BlogTopic)[] = ['all', ...topics];
 
   return (
     <div className="flex flex-col gap-6">
@@ -39,15 +46,19 @@ export function BlogPostCards({ blogPosts }: { blogPosts: BlogPost[] }) {
         <ToggleGroup
           type="single"
           value={activeTopic}
-          aria-label="Filter articles by topic"
+          aria-label={t.blog.allTopics}
           onValueChange={(topic) => {
-            if (topic === 'All topics' || topics.includes(topic)) {
+            if (topic === 'all') {
+              setActiveTopic(topic);
+            } else if (isAvailableTopic(topic, topics)) {
               setActiveTopic(topic);
             }
           }}
         >
-          {['All topics', ...topics].map((topic) => {
+          {topicOptions.map((topic) => {
             const isActive = activeTopic === topic;
+            const topicLabel =
+              topic === 'all' ? t.blog.allTopics : t.blog.topics[topic];
             return (
               <ToggleGroupItem
                 key={topic}
@@ -57,7 +68,7 @@ export function BlogPostCards({ blogPosts }: { blogPosts: BlogPost[] }) {
                 {isActive && (
                   <motion.span
                     layoutId="active-blog-topic"
-                    className="absolute inset-0 z-0 rounded-full bg-primary"
+                    className="bg-primary absolute inset-0 z-0 rounded-full"
                     transition={
                       shouldReduceMotion
                         ? { duration: 0 }
@@ -65,15 +76,18 @@ export function BlogPostCards({ blogPosts }: { blogPosts: BlogPost[] }) {
                     }
                   />
                 )}
-                <span className="relative z-10">{topic}</span>
+                <span className="relative z-10">{topicLabel}</span>
               </ToggleGroupItem>
             );
           })}
         </ToggleGroup>
       </LayoutGroup>
 
-      <p className="font-mono text-[11px] text-muted-foreground" aria-live="polite">
-        {String(visiblePosts.length).padStart(2, '0')} ARTICLES
+      <p
+        className="text-muted-foreground font-mono text-[11px]"
+        aria-live="polite"
+      >
+        {String(visiblePosts.length).padStart(2, '0')} {t.blog.articlesCount}
       </p>
 
       <motion.div
@@ -101,7 +115,7 @@ export function BlogPostCards({ blogPosts }: { blogPosts: BlogPost[] }) {
             <BlogPostCard
               singlePost={post}
               image={post.image ?? undefined}
-              topics={metadata.topics}
+              topics={metadata.topics.map((topic) => t.blog.topics[topic])}
               readingTime={metadata.readingTime}
             />
           </motion.div>

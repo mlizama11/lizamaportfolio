@@ -3,6 +3,7 @@ import { Entry } from 'contentful';
 
 import { ContentImage, parseContentfulContentImage } from './contentImage';
 import contentfulClient from './contentfulClient';
+import fallbackEntries from './fallbackPosts.json';
 import { TypeBlogPostSkeleton } from './types';
 
 type BlogPostEntry = Entry<TypeBlogPostSkeleton, undefined, string>;
@@ -30,46 +31,127 @@ export function parseContentfulBlogPost(
     return null;
   }
 
+  const fields = blogPostEntry.fields as Record<string, unknown>;
+
   return {
     id: blogPostEntry.sys.id,
     createdAt: blogPostEntry.sys.createdAt,
     updatedAt: blogPostEntry.sys.updatedAt,
-    title: blogPostEntry.fields.title || '',
-    description: blogPostEntry.fields.description || '',
-    slug: blogPostEntry.fields.slug || '',
-    date: blogPostEntry.fields.date || '',
-    body: blogPostEntry.fields.body || null,
-    image: parseContentfulContentImage(blogPostEntry.fields.image),
-    images: blogPostEntry.fields.images || undefined
+    title: (fields.title as string) || '',
+    description: (fields.description as string) || '',
+    slug: (fields.slug as string) || '',
+    date: (fields.date as string) || '',
+    body: (fields.body as RichTextDocument) || null,
+    image: parseContentfulContentImage(fields.image as never),
+    images: (fields.images as RichTextDocument) || undefined
   };
 }
 
-export async function fetchBlogPosts(): Promise<BlogPost[]> {
-  const contentful = contentfulClient();
+export type FetchBlogPostsOptions = {
+  locale?: string;
+};
 
-  const blogPostsResult = await contentful.getEntries<TypeBlogPostSkeleton>({
-    content_type: 'blogPost',
-    include: 2
-  });
+const localeMapping: Record<string, string> = {
+  en: 'en-US',
+  es: 'es',
+  fr: 'fr',
+  de: 'de'
+};
 
-  return blogPostsResult.items.map(
-    (blogPostEntry) => parseContentfulBlogPost(blogPostEntry) as BlogPost
-  );
+export async function fetchBlogPosts(
+  options?: FetchBlogPostsOptions
+): Promise<BlogPost[]> {
+  try {
+    const spaceId = process.env.CONTENTFUL_SPACE_ID;
+    const token = process.env.CONTENTFUL_ACCESS_TOKEN;
+
+    if (!spaceId || !token) {
+      return getFallbackBlogPosts();
+    }
+
+    const contentful = contentfulClient();
+    const query: Record<string, unknown> = {
+      content_type: 'blogPost',
+      include: 2
+    };
+
+    if (options?.locale && localeMapping[options.locale]) {
+      query.locale = localeMapping[options.locale];
+    }
+
+    const blogPostsResult =
+      await contentful.getEntries<TypeBlogPostSkeleton>(query);
+
+    if (!blogPostsResult?.items?.length) {
+      return getFallbackBlogPosts();
+    }
+
+    return blogPostsResult.items.map(
+      (blogPostEntry) => parseContentfulBlogPost(blogPostEntry) as BlogPost
+    );
+  } catch (error) {
+    console.warn(
+      'Falling back to cached blog posts due to Contentful fetch issue:',
+      error
+    );
+    return getFallbackBlogPosts();
+  }
 }
 
-type FetchBlogPostOptions = {
+export type FetchBlogPostOptions = {
   slug: string;
+  locale?: string;
 };
+
 export async function fetchBlogPost({
-  slug
+  slug,
+  locale
 }: FetchBlogPostOptions): Promise<BlogPost | null> {
-  const contentful = contentfulClient();
+  try {
+    const spaceId = process.env.CONTENTFUL_SPACE_ID;
+    const token = process.env.CONTENTFUL_ACCESS_TOKEN;
 
-  const blogPostsResult = await contentful.getEntries<TypeBlogPostSkeleton>({
-    content_type: 'blogPost',
-    'fields.slug': slug,
-    include: 2
-  });
+    if (!spaceId || !token) {
+      return getFallbackBlogPost(slug);
+    }
 
-  return parseContentfulBlogPost(blogPostsResult.items[0]);
+    const contentful = contentfulClient();
+    const query: Record<string, unknown> = {
+      content_type: 'blogPost',
+      'fields.slug': slug,
+      include: 2
+    };
+
+    if (locale && localeMapping[locale]) {
+      query.locale = localeMapping[locale];
+    }
+
+    const blogPostsResult =
+      await contentful.getEntries<TypeBlogPostSkeleton>(query);
+
+    if (!blogPostsResult?.items?.length) {
+      return getFallbackBlogPost(slug);
+    }
+
+    return parseContentfulBlogPost(blogPostsResult.items[0]);
+  } catch (error) {
+    console.warn(`Falling back to cached blog post for ${slug}:`, error);
+    return getFallbackBlogPost(slug);
+  }
+}
+
+function getFallbackBlogPosts(): BlogPost[] {
+  return (fallbackEntries as unknown as BlogPostEntry[])
+    .map((entry) => parseContentfulBlogPost(entry))
+    .filter((post): post is BlogPost => post !== null);
+}
+
+function getFallbackBlogPost(slug: string): BlogPost | null {
+  const match = (fallbackEntries as unknown as BlogPostEntry[]).find(
+    (entry) => {
+      const f = entry.fields as Record<string, unknown>;
+      return f.slug === slug;
+    }
+  );
+  return match ? parseContentfulBlogPost(match) : null;
 }

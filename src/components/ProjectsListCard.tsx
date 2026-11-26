@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { useState } from 'react';
 
+import { useLanguage } from '@/i18n/LanguageContext';
 import { Project, ProjectType } from '@/types';
 
 import { Card, CardContent, CardHeader } from './Card';
@@ -23,6 +24,7 @@ export function ProjectsListCard({
 }) {
   const { id, img, title, description, link, techStack, type, sourceCode } =
     project;
+  const { t } = useLanguage();
   const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
 
   const isPdfLink = (url: string | undefined): boolean => {
@@ -36,6 +38,9 @@ export function ProjectsListCard({
       setIsPdfModalOpen(true);
     }
   };
+
+  const categoryName = t.works.categories[type] || type;
+
   return (
     <Card className="h-full min-w-0" key={`${type}-${id}`}>
       <CardHeader>
@@ -52,7 +57,7 @@ export function ProjectsListCard({
         <div>
           <div className="mb-3 flex items-center justify-between gap-3">
             <span className="text-primary font-mono text-[10px] tracking-[0.16em]">
-              {type.toUpperCase()}
+              {categoryName.toUpperCase()}
             </span>
             <span className="text-muted-foreground font-mono text-[10px]">
               {String(id).padStart(2, '0')}
@@ -70,15 +75,15 @@ export function ProjectsListCard({
           {techStack && (
             <div className="flex flex-col gap-2.5 pt-5">
               <span className="text-muted-foreground font-mono text-[10px] tracking-[0.16em]">
-                BUILT WITH
+                {t.works.builtWith}
               </span>
               <div className="flex flex-wrap gap-1.5">
-                {techStack.map(({ title }) => (
+                {techStack.map(({ title: techTitle }) => (
                   <span
-                    key={title}
+                    key={techTitle}
                     className="border-border bg-muted text-foreground rounded-md border px-2 py-1 font-mono text-[10px]"
                   >
-                    {title}
+                    {techTitle}
                   </span>
                 ))}
               </div>
@@ -95,7 +100,7 @@ export function ProjectsListCard({
               variant="blue"
               className="font-mono text-xs"
             >
-              Repository ↗
+              {t.works.repository}
             </NextLink>
           )}
           {type !== ProjectType.AUDIOVISUAL && (
@@ -103,7 +108,7 @@ export function ProjectsListCard({
               {isPdfLink(link) ? (
                 <Dialog open={isPdfModalOpen} onOpenChange={setIsPdfModalOpen}>
                   <DialogTrigger asChild>
-                    <Button variant="secondary">View document</Button>
+                    <Button variant="secondary">{t.works.viewDocument}</Button>
                   </DialogTrigger>
                   <DialogContent
                     showCloseButton={false}
@@ -122,7 +127,7 @@ export function ProjectsListCard({
                     </div>
                     <div className="flex h-16 w-full items-center justify-center">
                       <DialogClose asChild>
-                        <Button variant="secondary">Close</Button>
+                        <Button variant="secondary">{t.works.close}</Button>
                       </DialogClose>
                     </div>
                   </DialogContent>
@@ -137,7 +142,7 @@ export function ProjectsListCard({
                   rel="noreferrer"
                   className="font-mono text-xs"
                 >
-                  Live project ↗
+                  {t.works.liveProject}
                 </NextLink>
               )}
             </>
@@ -145,7 +150,7 @@ export function ProjectsListCard({
           {type === ProjectType.AUDIOVISUAL && (
             <Dialog>
               <DialogTrigger asChild>
-                <Button variant="secondary">Watch video</Button>
+                <Button variant="secondary">{t.works.watchVideo}</Button>
               </DialogTrigger>
 
               <DialogContent
@@ -158,7 +163,7 @@ export function ProjectsListCard({
                 </DialogHeader>
                 <div className="aspect-video w-full max-[700px]:w-95 max-[400px]:w-full">
                   <iframe
-                    title="vimeo-player"
+                    title="video-player"
                     className="inset-0 h-full w-full"
                     src={link}
                     referrerPolicy="strict-origin-when-cross-origin"
@@ -167,7 +172,7 @@ export function ProjectsListCard({
                 </div>
                 <div className="flex h-16 w-full items-center justify-center">
                   <DialogClose asChild>
-                    <Button variant="secondary">Close</Button>
+                    <Button variant="secondary">{t.works.close}</Button>
                   </DialogClose>
                 </div>
               </DialogContent>

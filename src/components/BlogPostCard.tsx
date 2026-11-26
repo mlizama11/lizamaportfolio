@@ -1,5 +1,8 @@
+'use client';
+
 import Image from 'next/image';
 
+import { useLanguage } from '@/i18n/LanguageContext';
 import { formatDate } from '@/lib/dateFormat';
 import { BlogPost, SimpleImage } from '@/types';
 
@@ -18,7 +21,11 @@ export function BlogPostCard({
   readingTime?: number;
 }) {
   const { id, title, description, date, slug } = singlePost;
-  const formattedDate = formatDate(date);
+  const { t, locale } = useLanguage();
+  const formattedDate = formatDate(date, locale);
+  const translated = t.blog.articles.find((article) => article.slug === slug);
+  const displayTitle = translated?.title || title;
+  const displayDescription = translated?.description || description;
 
   return (
     <Card className="h-full min-w-0" key={id}>
@@ -33,15 +40,15 @@ export function BlogPostCard({
             loading="lazy"
           />
         ) : (
-          <div className="flex h-full items-end bg-muted p-6">
-            <span className="font-mono text-xs tracking-[0.2em] text-primary">
+          <div className="bg-muted flex h-full items-end p-6">
+            <span className="text-primary font-mono text-xs tracking-[0.2em]">
               FIELD NOTES / ML
             </span>
           </div>
         )}
         {readingTime !== undefined && (
-          <span className="absolute top-4 right-4 rounded-full border border-border bg-background/90 px-2.5 py-1 font-mono text-[10px] text-foreground backdrop-blur">
-            {readingTime} min read
+          <span className="border-border bg-background/90 text-foreground absolute top-4 right-4 rounded-full border px-2.5 py-1 font-mono text-[10px] backdrop-blur">
+            {readingTime} {t.blog.minRead}
           </span>
         )}
       </CardHeader>
@@ -52,7 +59,7 @@ export function BlogPostCard({
               {topics.map((topic) => (
                 <span
                   key={topic}
-                  className="rounded-md border border-border bg-secondary px-2 py-1 font-mono text-[9px] text-secondary-foreground"
+                  className="border-border bg-secondary text-secondary-foreground rounded-md border px-2 py-1 font-mono text-[9px]"
                 >
                   {topic}
                 </span>
@@ -60,22 +67,24 @@ export function BlogPostCard({
             </div>
           )}
           <div className="flex flex-col gap-3">
-            <h3 className="font-montserrat text-xl leading-snug font-semibold tracking-tight text-card-foreground">
-              {title}
+            <h3 className="font-montserrat text-card-foreground text-xl leading-snug font-semibold tracking-tight">
+              {displayTitle}
             </h3>
-            <span className="font-mono text-[10px] text-muted-foreground">
+            <span className="text-muted-foreground font-mono text-[10px]">
               {formattedDate}
             </span>
-            <p className="text-sm leading-7 text-muted-foreground">{description}</p>
+            <p className="text-muted-foreground text-sm leading-7">
+              {displayDescription}
+            </p>
           </div>
         </div>
-        <div className="flex justify-end border-t border-border pt-4">
+        <div className="border-border flex justify-end border-t pt-4">
           <NextLink
             href={`/blog/${slug}`}
             variant="secondary"
-            aria-label={`Read ${title}`}
+            aria-label={`${t.blog.readArticle} ${displayTitle}`}
           >
-            Read article ↗
+            {t.blog.readArticle}
           </NextLink>
         </div>
       </CardContent>

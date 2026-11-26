@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 import { PiArrowDownRight, PiDownload, PiMapPin } from 'react-icons/pi';
 
@@ -7,6 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger
 } from '@/components/ui/dropdown-menu';
+import { useLanguage } from '@/i18n/LanguageContext';
 
 import { CopyEmailButton } from './CopyEmailButton';
 import { Section } from './layout/Section';
@@ -18,6 +21,8 @@ const socialLinks = [
 ];
 
 export default function Intro() {
+  const { t } = useLanguage();
+
   return (
     <Section id="home" className="relative">
       <div className="bg-accent/10 pointer-events-none absolute -top-10 -right-20 -z-10 size-72 rounded-full blur-[110px]" />
@@ -25,31 +30,29 @@ export default function Intro() {
         <div className="flex flex-col items-start gap-8">
           <div className="border-primary/20 bg-primary/5 text-primary flex items-center gap-2 rounded-full border px-3 py-1.5 font-mono text-xs tracking-wide">
             <span className="bg-primary size-1.5 animate-pulse rounded-full" />
-            FULL STACK DEVELOPER{' '}
-            <span className="text-muted-foreground">/</span> EUROPEAN UNION
+            {t.intro.badge} <span className="text-muted-foreground">/</span>{' '}
+            {t.intro.union}
           </div>
           <div>
             <p className="text-muted-foreground mb-2 font-mono text-sm">
-              HELLO, I&apos;M
+              {t.intro.hello}
             </p>
             <h1 className="font-montserrat text-foreground text-5xl leading-[1.05] font-semibold tracking-[-0.06em] sm:text-7xl">
-              Mauricio
+              {t.intro.name}
               <br />
               <span className="text-primary">Lizama.</span>
             </h1>
           </div>
           <div className="max-w-2xl space-y-3">
             <p className="font-montserrat text-foreground text-xl font-medium sm:text-2xl">
-              Full Stack Developer &amp; Communications Specialist
+              {t.intro.roleTitle}
             </p>
             <p className="text-muted-foreground max-w-xl text-sm leading-7 sm:text-base">
-              I build thoughtful digital products with TypeScript, React, and
-              Node.js—bringing a communicator&apos;s perspective to every
-              interface and interaction.
+              {t.intro.bio}
             </p>
             <p className="text-muted-foreground flex items-center gap-2 pt-1 text-xs">
               <PiMapPin className="text-primary size-4" />
-              European Union
+              {t.intro.location}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3">
@@ -57,13 +60,13 @@ export default function Intro() {
               href="#works"
               className="group bg-primary text-primary-foreground hover:bg-accent hover:text-accent-foreground inline-flex items-center gap-2 rounded-full px-5 py-3 font-mono text-sm font-medium transition"
             >
-              Explore projects
+              {t.intro.exploreProjects}
               <PiArrowDownRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
             </a>
             <DropdownMenu>
               <DropdownMenuTrigger className="border-border text-foreground hover:border-primary hover:text-primary inline-flex items-center gap-2 rounded-full border px-5 py-3 font-mono text-sm transition">
                 <PiDownload className="size-4" />
-                Download CV
+                {t.intro.downloadCv}
               </DropdownMenuTrigger>
               <DropdownMenuContent align="start">
                 <DropdownMenuItem asChild>
@@ -73,7 +76,7 @@ export default function Intro() {
                     rel="noreferrer"
                     download
                   >
-                    Functional
+                    {t.intro.functionalCv}
                   </a>
                 </DropdownMenuItem>
                 <DropdownMenuItem asChild>
@@ -83,7 +86,7 @@ export default function Intro() {
                     rel="noreferrer"
                     download
                   >
-                    Creative
+                    {t.intro.creativeCv}
                   </a>
                 </DropdownMenuItem>
               </DropdownMenuContent>

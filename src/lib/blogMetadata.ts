@@ -1,23 +1,27 @@
 import type { BlogPost } from '@/contentful/blogPosts';
+import type { BlogTopic } from '@/i18n/types';
 
-const topicMatchers = [
+const topicMatchers: {
+  topic: Exclude<BlogTopic, 'notes'>;
+  pattern: RegExp;
+}[] = [
   {
-    topic: 'Software',
+    topic: 'software',
     pattern:
       /\b(software|code|coding|programming|developer|development|technology|web development|javascript|typescript|react|next\.?js|python|api|frontend|backend)\b/i
   },
   {
-    topic: 'Sustainability',
+    topic: 'sustainability',
     pattern:
       /\b(sustainab\w*|climate|carbon|emission|conservation|renewable|ecosystem)\b/i
   },
   {
-    topic: 'Culture & Society',
+    topic: 'cultureAndSociety',
     pattern:
       /\b(cultur\w*|artist|artistic|artwork|theatre|theater|journalis\w*|photograph\w*|film|media|music|histor\w*|politic\w*|social|society|human rights|palestine|chile|gaza|conflict)\b/i
   },
   {
-    topic: 'Career & Learning',
+    topic: 'careerAndLearning',
     pattern:
       /\b(career|learn\w*|course|education|student|professional|job search|resume)\b/i
   }
@@ -39,16 +43,17 @@ export function getBlogMetadata(
   post: Pick<BlogPost, 'title' | 'description' | 'body'>
 ) {
   const searchableText = `${post.title} ${post.description}`;
-  const topics = topicMatchers
+  const topics: BlogTopic[] = topicMatchers
     .filter(({ pattern }) => pattern.test(searchableText))
     .map(({ topic }) => topic);
+  const resolvedTopics: BlogTopic[] = topics.length > 0 ? topics : ['notes'];
   const wordCount = `${searchableText} ${extractText(post.body)}`
     .trim()
     .split(/\s+/)
     .filter(Boolean).length;
 
   return {
-    topics: topics.length > 0 ? topics : ['Notes'],
+    topics: resolvedTopics,
     readingTime: Math.max(1, Math.ceil(wordCount / 200))
   };
 }

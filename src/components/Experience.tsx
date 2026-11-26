@@ -1,13 +1,17 @@
-import { experiences } from '@/constants/experience';
+'use client';
+
+import { useLanguage } from '@/i18n/LanguageContext';
 
 import { Section, SectionTitle } from './layout/Section';
 
 export default function Experience() {
+  const { t } = useLanguage();
+
   return (
     <Section id="experience">
-      <SectionTitle>Work experience</SectionTitle>
+      <SectionTitle>{t.experience.title}</SectionTitle>
       <div className="flex flex-col gap-10">
-        {experiences.map(
+        {t.experience.experiences.map(
           ({ company, location, period, role, responsibilities }) => (
             <div
               key={company}

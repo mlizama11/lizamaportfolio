@@ -13,7 +13,7 @@ function Card({
     <div
       data-slot="card"
       className={cn(
-        'flex flex-1 flex-col overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-colors hover:border-primary/40',
+        'border-border bg-card hover:border-primary/40 flex flex-1 flex-col overflow-hidden rounded-xl border shadow-sm transition-colors',
         className
       )}
     >

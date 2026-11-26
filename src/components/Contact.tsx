@@ -1,3 +1,7 @@
+'use client';
+
+import { useLanguage } from '@/i18n/LanguageContext';
+
 import { CopyEmailButton } from './CopyEmailButton';
 
 const professionalLinks = [
@@ -7,33 +11,35 @@ const professionalLinks = [
 ];
 
 export default function Contact() {
+  const { t } = useLanguage();
+
   return (
-    <div className="grid gap-8 rounded-2xl border border-border bg-card p-6 shadow-sm sm:grid-cols-[1fr_auto] sm:items-center sm:p-9">
+    <div className="border-border bg-card grid gap-8 rounded-2xl border p-6 shadow-sm sm:grid-cols-[1fr_auto] sm:items-center sm:p-9">
       <div>
-        <p className="font-mono text-[10px] tracking-[0.2em] text-primary">
-          OPEN FOR A CONVERSATION
+        <p className="text-primary font-mono text-[10px] tracking-[0.2em]">
+          {t.contact.openForConversation}
         </p>
         <a
           href="mailto:mlizamaoliger@gmail.com"
-          className="font-montserrat mt-3 inline-block text-xl font-medium text-foreground transition hover:text-primary sm:text-2xl"
+          className="font-montserrat text-foreground hover:text-primary mt-3 inline-block text-xl font-medium transition sm:text-2xl"
         >
           mlizamaoliger@gmail.com
         </a>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Have a project or an interesting idea? Get in touch directly.
+        <p className="text-muted-foreground mt-2 text-sm">
+          {t.contact.subtitle}
         </p>
       </div>
       <div className="flex flex-col items-start gap-4 sm:items-end">
         <div className="flex items-center gap-3">
           <CopyEmailButton />
-          <span className="h-4 w-px bg-border" />
+          <span className="bg-border h-4 w-px" />
           {professionalLinks.map(({ label, href }) => (
             <a
               key={label}
               href={href}
               target="_blank"
               rel="noreferrer"
-              className="font-mono text-xs text-muted-foreground transition hover:text-primary"
+              className="text-muted-foreground hover:text-primary font-mono text-xs transition"
             >
               {label} ↗
             </a>
@@ -43,9 +49,9 @@ export default function Contact() {
           href="https://linko.page/mlizama"
           target="_blank"
           rel="noreferrer"
-          className="font-mono text-[10px] text-muted-foreground transition hover:text-primary"
+          className="text-muted-foreground hover:text-primary font-mono text-[10px] transition"
         >
-          All professional links ↗
+          {t.contact.allLinks}
         </a>
       </div>
     </div>

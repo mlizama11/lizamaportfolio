@@ -11,10 +11,12 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { FiMenu, FiX } from 'react-icons/fi';
 
+import { LanguageToggle } from '@/components/theme/LanguageToggle';
 import { ModeToggle } from '@/components/theme/ModeToggle';
-import { links } from '@/constants/site';
+import { useLanguage } from '@/i18n/LanguageContext';
 
 export default function Header() {
+  const { t } = useLanguage();
   const [isOpen, setIsOpen] = useState(false);
   const [activeHref, setActiveHref] = useState('/#home');
   const { scrollYProgress } = useScroll();
@@ -24,6 +26,17 @@ export default function Header() {
     restDelta: 0.001
   });
   const shouldReduceMotion = useReducedMotion();
+
+  const navLinks = [
+    { href: '/#home', label: t.nav.home },
+    { href: '/#about', label: t.nav.about },
+    { href: '/#works', label: t.nav.works },
+    { href: '/#experience', label: t.nav.experience },
+    { href: '/#education', label: t.nav.education },
+    { href: '/#stack', label: t.nav.stack },
+    { href: '/#blog', label: t.nav.blog },
+    { href: '/#contact', label: t.nav.contact }
+  ];
 
   return (
     <header className="h-20 w-full">
@@ -81,7 +94,7 @@ export default function Header() {
           </Link>
 
           <div className="hidden items-center gap-1 min-[900px]:flex">
-            {links.map(({ href, label }) => (
+            {navLinks.map(({ href, label }) => (
               <div key={href} className="relative">
                 <Link
                   href={href}
@@ -105,15 +118,16 @@ export default function Header() {
             ))}
           </div>
 
-          <div className="border-border border-l pl-3">
-            <ModeToggle />
+          <div className="border-border flex items-center gap-2 max-[900px]:mr-2 max-[900px]:ml-auto min-[900px]:border-l min-[900px]:pl-3">
+            <LanguageToggle />
+            <div className="border-border border-l pl-2">
+              <ModeToggle />
+            </div>
           </div>
 
           <button
             type="button"
-            aria-label={
-              isOpen ? 'Close navigation menu' : 'Open navigation menu'
-            }
+            aria-label={isOpen ? t.nav.menuClose : t.nav.menuOpen}
             aria-expanded={isOpen}
             className="border-border text-foreground hover:bg-muted focus-visible:ring-ring flex size-10 items-center justify-center rounded-lg border transition-colors focus-visible:ring-2 focus-visible:outline-none min-[900px]:hidden"
             onClick={() => setIsOpen((open) => !open)}
@@ -139,7 +153,7 @@ export default function Header() {
               className="border-border bg-background/95 overflow-hidden border-t min-[900px]:hidden"
             >
               <div className="mx-auto flex w-full max-w-300 flex-col gap-1 px-6 py-3">
-                {links.map(({ href, label }, index) => (
+                {navLinks.map(({ href, label }, index) => (
                   <motion.div
                     key={href}
                     initial={{ opacity: 0, x: -8 }}

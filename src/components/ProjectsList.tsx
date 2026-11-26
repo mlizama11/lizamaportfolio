@@ -1,9 +1,10 @@
 'use client';
 
 import { LayoutGroup, motion, useReducedMotion } from 'motion/react';
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 
 import { works } from '@/constants/works';
+import { useLanguage } from '@/i18n/LanguageContext';
 import { ProjectType } from '@/types';
 
 import { ProjectsListCard } from './ProjectsListCard';
@@ -12,14 +13,30 @@ import { ToggleGroup, ToggleGroupItem } from './ui/toggle-group';
 const allTypes = Object.values(ProjectType);
 const isProjectCategory = (value: string): value is ProjectType | 'All' =>
   value === 'All' || allTypes.some((type) => type === value);
-const allProjects = works.flatMap(({ type, projects }) =>
-  projects.map((project) => ({ ...project, type }))
-);
 
 export function ProjectsList() {
+  const { t } = useLanguage();
   const [activeType, setActiveType] = useState<ProjectType | 'All'>('All');
   const shouldReduceMotion = useReducedMotion();
-  const visibleProjects = allProjects.filter(
+
+  // Combine raw project data with active locale translations
+  const localizedProjects = useMemo(() => {
+    return works.flatMap(({ type, projects }) =>
+      projects.map((project) => {
+        const translated = t.works.projects.find(
+          (p) => p.id === project.id && p.type === type
+        );
+        return {
+          ...project,
+          type,
+          title: translated?.title || project.title,
+          description: translated?.description || project.description
+        };
+      })
+    );
+  }, [t.works.projects]);
+
+  const visibleProjects = localizedProjects.filter(
     ({ type }) => activeType === 'All' || type === activeType
   );
 
@@ -29,7 +46,7 @@ export function ProjectsList() {
         <ToggleGroup
           type="single"
           value={activeType}
-          aria-label="Project categories"
+          aria-label={t.works.title}
           onValueChange={(value) => {
             if (isProjectCategory(value)) setActiveType(value);
           }}
@@ -37,6 +54,10 @@ export function ProjectsList() {
         >
           {(['All', ...allTypes] as const).map((category) => {
             const isActive = activeType === category;
+            const categoryLabel =
+              category === 'All'
+                ? t.works.categories.All
+                : t.works.categories[category];
             return (
               <ToggleGroupItem
                 key={category}
@@ -54,9 +75,7 @@ export function ProjectsList() {
                     }
                   />
                 )}
-                <span className="relative z-10">
-                  {category === 'All' ? 'All work' : category}
-                </span>
+                <span className="relative z-10">{categoryLabel}</span>
               </ToggleGroupItem>
             );
           })}
@@ -67,7 +86,8 @@ export function ProjectsList() {
         className="text-muted-foreground font-mono text-[11px]"
         aria-live="polite"
       >
-        {String(visibleProjects.length).padStart(2, '0')} PROJECTS
+        {String(visibleProjects.length).padStart(2, '0')}{' '}
+        {t.works.projectsCount}
       </p>
 
       <motion.div

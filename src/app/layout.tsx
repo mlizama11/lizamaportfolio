@@ -7,6 +7,7 @@ import Footer from '@/components/layout/Footer';
 import Header from '@/components/layout/Header';
 import { ThemeProvider } from '@/components/theme/ThemeProvider';
 import { siteDescription, siteTitle, siteUrl } from '@/constants/site';
+import { LanguageProvider } from '@/i18n/LanguageContext';
 import { cn } from '@/lib/utils';
 
 import './globals.css';
@@ -80,16 +81,18 @@ export default async function RootLayout({
           enableSystem={false}
           disableTransitionOnChange
         >
-          <MotionConfig reducedMotion="user">
-            <div className="flex min-h-screen w-full max-w-360 flex-col justify-between gap-16 scroll-smooth">
-              <Header />
-              <main className="mx-auto flex w-full max-w-6xl grow flex-col gap-24 px-6 pt-8 pb-24 max-sm:gap-16 max-sm:px-5">
-                {children}
-              </main>
-              <Footer />
-              <Toaster richColors position="bottom-right" />
-            </div>
-          </MotionConfig>
+          <LanguageProvider>
+            <MotionConfig reducedMotion="user">
+              <div className="flex min-h-screen w-full max-w-360 flex-col justify-between gap-16 scroll-smooth">
+                <Header />
+                <main className="mx-auto flex w-full max-w-6xl grow flex-col gap-24 px-6 pt-8 pb-24 max-sm:gap-16 max-sm:px-5">
+                  {children}
+                </main>
+                <Footer />
+                <Toaster richColors position="bottom-right" />
+              </div>
+            </MotionConfig>
+          </LanguageProvider>
         </ThemeProvider>
       </body>
     </html>
