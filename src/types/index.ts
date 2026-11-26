@@ -57,16 +57,6 @@ export type EducationItem = {
   details?: string[];
 };
 
-export type ContactFormData = {
-  firstName: string;
-  lastName: string;
-  companyName?: string;
-  email: string;
-  message: string;
-  altcha: string;
-  honeyPot?: string;
-};
-
 export type SimpleImage = {
   src: string;
   alt: string;
@@ -82,10 +72,6 @@ export type BlogPost = {
   date: string;
   slug: string;
   image: SimpleImage | null;
-};
-
-export type BlogPostsListProps = {
-  blogPosts: BlogPost[];
 };
 
 export type SocialMediaShareProps = {
