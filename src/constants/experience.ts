@@ -8,11 +8,11 @@ export const experiences: Experience[] = [
     period: 'Nov 2021 — Jun 2025',
     role: 'Full Stack Developer',
     responsibilities: [
-      'Developed a software application using React and Nest with a SQL database.',
-      'Collaborated with cross-functional teams to enhance project delivery and user experience.',
-      'Supported the Webflow main website (planted.green).',
-      'Participated in tree-planting initiatives around Cologne.',
-      'Completed the learning certificate "The Joy of React" by Josh W. Comeau.'
+      'Built features for a CO₂ reporting application across its React frontend and NestJS backend, backed by a SQL database.',
+      'Partnered with cross-functional teammates to improve product functionality and delivery.',
+      'Maintained and supported the company’s Webflow website, planted.green.',
+      'Took part in local tree-planting initiatives around Cologne.',
+      'Completed Josh W. Comeau’s “The Joy of React” course.'
     ]
   },
   {
@@ -22,8 +22,8 @@ export const experiences: Experience[] = [
     role: 'Multimedia and Communications Officer',
     responsibilities: [
       'Developed strategic, political, and corporate communications for the Press and Communications Department.',
-      'Produced multimedia content, including videos and photography, to support OAS initiatives.',
-      'Supported and participated in high-level political events.'
+      'Produced video and photography content to document and support OAS initiatives.',
+      'Covered and supported high-level political events.'
     ]
   },
   {
@@ -32,9 +32,9 @@ export const experiences: Experience[] = [
     period: 'Oct 2008 — Dec 2011',
     role: 'Communications Officer',
     responsibilities: [
-      'Handled corporate and strategic communications for the Cultural Promotion Department.',
-      'Analyzed audience feedback to refine promotional strategies and improve outreach effectiveness.',
-      'Developed engaging press releases and created marketing materials to boost visibility of events, exhibitions, and activities.'
+      'Led corporate and strategic communications for the Cultural Promotion Department.',
+      'Used audience feedback to refine promotional strategy and outreach.',
+      'Wrote press releases and created marketing materials for events, exhibitions, and theatre programs.'
     ]
   }
 ];

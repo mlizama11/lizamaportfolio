@@ -1,30 +1,52 @@
 'use client';
 
-import { AnimatePresence, motion } from 'motion/react';
+import {
+  AnimatePresence,
+  motion,
+  useReducedMotion,
+  useScroll,
+  useSpring
+} from 'motion/react';
+import Link from 'next/link';
 import { useState } from 'react';
 import { FiMenu, FiX } from 'react-icons/fi';
-import Link from 'next/link';
 
+import { ModeToggle } from '@/components/theme/ModeToggle';
 import { links } from '@/constants/site';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
+  const [activeHref, setActiveHref] = useState('/#home');
+  const { scrollYProgress } = useScroll();
+  const scrollProgress = useSpring(scrollYProgress, {
+    stiffness: 100,
+    damping: 30,
+    restDelta: 0.001
+  });
+  const shouldReduceMotion = useReducedMotion();
 
   return (
-    <header id="home" className="h-20 w-full">
+    <header className="h-20 w-full">
       <motion.nav
         aria-label="Main navigation"
         initial={{ y: -24, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ type: 'spring', stiffness: 140, damping: 22 }}
-        className="fixed inset-x-0 top-0 z-50 border-b border-black/5 bg-white/85 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-black/75"
+        className="border-border bg-background/90 fixed inset-x-0 top-0 z-50 border-b shadow-[0_8px_40px_rgba(10,10,12,0.08)] backdrop-blur-2xl transition-colors"
       >
+        <motion.div
+          aria-hidden="true"
+          className="from-primary via-accent to-secondary absolute inset-x-0 bottom-0 h-px origin-left bg-linear-to-r"
+          style={{
+            scaleX: shouldReduceMotion ? scrollYProgress : scrollProgress
+          }}
+        />
         <div className="mx-auto flex h-20 w-full max-w-300 items-center justify-between px-6">
           <Link
             href="/#home"
             aria-label="Mauricio Lizama home"
             onClick={() => setIsOpen(false)}
-            className="group flex size-11 shrink-0 items-center justify-center rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+            className="group text-foreground focus-visible:ring-ring flex size-11 shrink-0 items-center justify-center rounded-lg focus-visible:ring-2 focus-visible:outline-none"
           >
             <motion.svg
               viewBox="0 0 44 44"
@@ -32,7 +54,7 @@ export default function Header() {
               whileHover={{ scale: 1.06 }}
               whileTap={{ scale: 0.96 }}
               transition={{ type: 'spring', stiffness: 350, damping: 20 }}
-              className="size-11 shrink-0 overflow-visible text-gray-900 dark:text-white"
+              className="text-foreground size-11 shrink-0 overflow-visible"
               fill="none"
             >
               <motion.path
@@ -47,7 +69,7 @@ export default function Header() {
               />
               <motion.path
                 d="M28 10v24h10"
-                stroke="#3b82f6"
+                stroke="var(--primary)"
                 strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -60,21 +82,40 @@ export default function Header() {
 
           <div className="hidden items-center gap-1 min-[900px]:flex">
             {links.map(({ href, label }) => (
-              <Link
-                key={href}
-                href={href}
-                className="rounded-lg px-3 py-2 text-sm font-medium text-gray-600 transition-colors hover:bg-gray-100 hover:text-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 dark:text-gray-300 dark:hover:bg-white/10 dark:hover:text-blue-400"
-              >
-                {label}
-              </Link>
+              <div key={href} className="relative">
+                <Link
+                  href={href}
+                  onClick={() => setActiveHref(href)}
+                  className="text-muted-foreground hover:text-primary focus-visible:ring-ring relative block rounded-lg px-3 py-2 font-mono text-xs transition-colors focus-visible:ring-2 focus-visible:outline-none"
+                >
+                  {label}
+                  {activeHref === href && (
+                    <motion.span
+                      layoutId="active-navigation-indicator"
+                      className="bg-primary absolute inset-x-3 -bottom-1 h-px"
+                      transition={{
+                        type: 'spring',
+                        stiffness: 400,
+                        damping: 32
+                      }}
+                    />
+                  )}
+                </Link>
+              </div>
             ))}
+          </div>
+
+          <div className="border-border border-l pl-3">
+            <ModeToggle />
           </div>
 
           <button
             type="button"
-            aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-label={
+              isOpen ? 'Close navigation menu' : 'Open navigation menu'
+            }
             aria-expanded={isOpen}
-            className="flex size-10 items-center justify-center rounded-lg border border-gray-200 text-gray-700 transition-colors hover:bg-gray-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 min-[900px]:hidden dark:border-white/15 dark:text-gray-200 dark:hover:bg-white/10"
+            className="border-border text-foreground hover:bg-muted focus-visible:ring-ring flex size-10 items-center justify-center rounded-lg border transition-colors focus-visible:ring-2 focus-visible:outline-none min-[900px]:hidden"
             onClick={() => setIsOpen((open) => !open)}
           >
             <motion.span
@@ -95,7 +136,7 @@ export default function Header() {
               animate={{ height: 'auto', opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.22, ease: 'easeInOut' }}
-              className="overflow-hidden border-t border-black/5 bg-white/95 min-[900px]:hidden dark:border-white/10 dark:bg-black/95"
+              className="border-border bg-background/95 overflow-hidden border-t min-[900px]:hidden"
             >
               <div className="mx-auto flex w-full max-w-300 flex-col gap-1 px-6 py-3">
                 {links.map(({ href, label }, index) => (
@@ -107,8 +148,11 @@ export default function Header() {
                   >
                     <Link
                       href={href}
-                      className="block rounded-lg px-4 py-3 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100 hover:text-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 dark:text-gray-200 dark:hover:bg-white/10 dark:hover:text-blue-400"
-                      onClick={() => setIsOpen(false)}
+                      className="text-muted-foreground hover:bg-muted hover:text-primary focus-visible:ring-ring block rounded-lg px-4 py-3 font-mono text-xs transition-colors focus-visible:ring-2 focus-visible:outline-none"
+                      onClick={() => {
+                        setIsOpen(false);
+                        setActiveHref(href);
+                      }}
                     >
                       {label}
                     </Link>

@@ -1,25 +1,42 @@
 'use client';
 
-import { useState } from 'react';
 import { PiCopyLight } from 'react-icons/pi';
+import { toast } from 'sonner';
 
 import { Button } from './ui/button';
 
+const email = 'mlizamaoliger@gmail.com';
+
 export function CopyEmailButton() {
-  const [copied, setCopied] = useState<boolean>(false);
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(email);
+      toast.success('Email address copied');
+    } catch {
+      toast.error(
+        'Could not copy the address. Use the email link to contact me.'
+      );
+    }
+  };
 
   return (
-    <div>
-      <Button
-        variant="ghost"
-        onClick={async () => {
-          await navigator.clipboard.writeText('mlizamaoliger@gmail.com');
-          setCopied(true);
-          setTimeout(() => setCopied(false), 1500);
-        }}
+    <div className="flex items-center gap-1">
+      <a
+        href={`mailto:${email}`}
+        className="font-mono text-xs text-muted-foreground transition hover:text-primary"
       >
-        <PiCopyLight className="size-6 shrink-0" />
-        <p>{copied ? 'Copied!' : 'mlizamaoliger@gmail.com'}</p>
+        Email
+      </a>
+      <Button
+        type="button"
+        variant="ghost"
+        size="icon-sm"
+        aria-label="Copy email address"
+        title="Copy email address"
+        onClick={copyEmail}
+        className="text-muted-foreground hover:bg-muted hover:text-primary"
+      >
+        <PiCopyLight className="size-4" />
       </Button>
     </div>
   );

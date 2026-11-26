@@ -5,17 +5,17 @@ import { cn } from '@/lib/utils';
 import { NextLinkProps } from '@/types';
 
 const nextLinkVariants = cva(
-  'z-30 rounded-md text-black outline-none hover:text-blue-400 focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200',
+  'z-30 rounded-md text-foreground outline-none transition-colors hover:text-primary focus-visible:ring-ring',
   {
     variants: {
       variant: {
         default:
-          'outline-none focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200',
+          'outline-none focus-visible:ring-2 focus-visible:ring-ring',
         primary:
-          'cursor-pointer text-sm font-medium text-black hover:text-blue-400 dark:text-gray-300 dark:hover:text-blue-400',
+          'cursor-pointer text-sm font-medium text-muted-foreground hover:text-primary',
         secondary:
-          'flex items-center border border-black bg-white px-4 py-2 text-sm font-medium text-black transition-colors outline-none hover:bg-black hover:text-white focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200 aria-disabled:pointer-events-none aria-disabled:opacity-5 dark:border-white dark:bg-transparent dark:text-white dark:hover:bg-white dark:hover:text-black',
-        blue: 'flex items-center border border-blue-700 px-4 py-2 text-sm font-medium text-blue-700 transition-colors outline-none hover:bg-blue-700 hover:text-white focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200 aria-disabled:pointer-events-none aria-disabled:opacity-5 dark:border-white dark:bg-blue-700 dark:text-white dark:hover:bg-white dark:hover:text-black'
+          'flex items-center rounded-full border border-border bg-background px-4 py-2 font-mono text-xs font-medium text-foreground transition-colors hover:border-primary hover:bg-muted hover:text-primary aria-disabled:pointer-events-none aria-disabled:opacity-50',
+        blue: 'flex items-center rounded-full border border-primary/40 bg-primary/10 px-4 py-2 font-mono text-xs font-medium text-primary transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground aria-disabled:pointer-events-none aria-disabled:opacity-50'
       }
     },
     defaultVariants: {

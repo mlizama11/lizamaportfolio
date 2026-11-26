@@ -8,6 +8,7 @@ import { siteUrl } from '@/constants/site';
 import RichText from '@/contentful/RichText';
 import { RichTextCarousel } from '@/contentful/RichTextCarousel';
 import { fetchBlogPost, fetchBlogPosts } from '@/contentful/blogPosts';
+import { getBlogMetadata } from '@/lib/blogMetadata';
 import { formatDate } from '@/lib/dateFormat';
 
 type Params = Promise<{ slug: string }>;
@@ -78,61 +79,74 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   if (!blogPost) {
     return notFound();
   }
-  if (!blogPost.image) return null;
-  const imageUrl = blogPost.image?.src;
   const blogPostDate = formatDate(blogPost.date);
+  const { readingTime, topics } = getBlogMetadata(blogPost);
 
   return (
-    <main className="flex grow flex-col gap-6 px-4">
-      <NextLink variant="primary" href="/">
-        ← Home
+    <main className="mx-auto flex w-full max-w-4xl grow flex-col gap-7">
+      <NextLink variant="primary" href="/blog" className="font-mono text-xs">
+        ← All articles
       </NextLink>
-      <div className="flex flex-col">
+      <article className="flex flex-col">
         {blogPost.image && (
           <>
-            <div className="h-80 w-full">
+            <div className="border-border h-64 w-full overflow-hidden rounded-xl border sm:h-104">
               <Image
-                src={imageUrl.toString()}
+                src={blogPost.image.src}
                 width={blogPost.image.width}
                 height={blogPost.image.height}
-                className="h-full w-full rounded object-cover object-[80%_40%]"
+                className="h-full w-full object-cover object-[80%_40%]"
                 alt={blogPost.image.alt}
                 priority
               />
             </div>
-            <div className="my-2 h-fit text-xs leading-5 text-gray-500 dark:text-gray-400">
+            <div className="text-muted-foreground mt-2 text-xs leading-5">
               {blogPost.image.alt}
             </div>
           </>
         )}
-        <div className="my-5 flex flex-col gap-3 px-8 text-center">
-          <h2>{blogPost.title}</h2>
-          <ul className="list-disc px-5">
-            <li className="italic">{blogPost.description}</li>
-          </ul>
-          <div className="flex items-center justify-end">
-            <span className="text-xs text-gray-500 dark:text-gray-400">
-              {blogPostDate}
-            </span>
+        <header className="mx-auto my-8 flex w-full max-w-3xl flex-col gap-5">
+          <div className="flex flex-wrap gap-2">
+            {topics.map((topic) => (
+              <span
+                key={topic}
+                className="border-border bg-secondary text-secondary-foreground rounded-full border px-3 py-1 font-mono text-[10px]"
+              >
+                {topic}
+              </span>
+            ))}
           </div>
-        </div>
-        <article className="max-[700px]:flex max-[700px]:flex-col max-[700px]:items-start max-[700px]:justify-center">
+          <h1 className="font-montserrat text-foreground text-3xl leading-tight font-semibold tracking-tight sm:text-5xl">
+            {blogPost.title}
+          </h1>
+          <p className="text-muted-foreground text-base leading-7">
+            {blogPost.description}
+          </p>
+          <div className="text-muted-foreground flex items-center gap-2 font-mono text-[11px]">
+            <span>{blogPostDate}</span>
+            <span aria-hidden="true">·</span>
+            <span>{readingTime} min read</span>
+          </div>
+        </header>
+        <div className="mx-auto w-full max-w-3xl">
           <RichText document={blogPost.body} />
-        </article>
+        </div>
         {blogPost.images && (
-          <div className="mt-4 flex flex-col items-center justify-center">
+          <div className="mx-auto mt-8 flex w-full max-w-3xl flex-col items-center justify-center">
             <RichTextCarousel document={blogPost.images} />
           </div>
         )}
-        <div className="my-5 flex flex-col gap-4">
-          <p className="font-bold">Share this post</p>
+        <div className="border-border mx-auto my-8 flex w-full max-w-3xl flex-col gap-4 border-t pt-5">
+          <p className="text-foreground font-mono text-xs">
+            SHARE THIS ARTICLE
+          </p>
           <SocialMediaShareBlog
             url={`${siteUrl}/blog/${blogPost.slug}`}
             sharingDefaultTitle={blogPost.title}
             siteDescription={blogPost.description}
           />
         </div>
-      </div>
+      </article>
     </main>
   );
 }

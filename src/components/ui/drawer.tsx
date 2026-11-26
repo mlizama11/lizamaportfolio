@@ -16,7 +16,7 @@ function DrawerTrigger({
 }: React.ComponentProps<typeof DrawerPrimitive.Trigger>) {
   return (
     <DrawerPrimitive.Trigger
-      className="dark:bg-background cursor-pointer rounded-md border bg-white p-1.5 text-black outline-none focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200 dark:border-white dark:text-white"
+      className="cursor-pointer rounded-md border border-border bg-background p-1.5 text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring"
       data-slot="drawer-trigger"
       {...props}
     />
@@ -43,7 +43,7 @@ function DrawerOverlay({
     <DrawerPrimitive.Overlay
       data-slot="drawer-overlay"
       className={cn(
-        'data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 fixed inset-0 z-50 bg-black/40',
+        'data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 fixed inset-0 z-50 bg-foreground/30',
         className
       )}
       {...props}
@@ -66,12 +66,12 @@ function DrawerContent({
           'data-[vaul-drawer-direction=top]:inset-x-0 data-[vaul-drawer-direction=top]:top-0 data-[vaul-drawer-direction=top]:mb-24 data-[vaul-drawer-direction=top]:max-h-[80vh] data-[vaul-drawer-direction=top]:rounded-b-lg data-[vaul-drawer-direction=top]:border-b',
           'data-[vaul-drawer-direction=bottom]:inset-x-0 data-[vaul-drawer-direction=bottom]:bottom-0 data-[vaul-drawer-direction=bottom]:mt-24 data-[vaul-drawer-direction=bottom]:max-h-[80vh] data-[vaul-drawer-direction=bottom]:rounded-t-lg data-[vaul-drawer-direction=bottom]:border-t',
           'data-[vaul-drawer-direction=right]:inset-y-0 data-[vaul-drawer-direction=right]:right-0 data-[vaul-drawer-direction=right]:w-3/4 data-[vaul-drawer-direction=right]:border-l data-[vaul-drawer-direction=right]:sm:max-w-sm',
-          'fixed right-0 bottom-0 left-0 flex flex-col items-center gap-4 rounded-t-lg border-0 bg-white pb-6 outline-none data-[vaul-drawer-direction=left]:inset-y-0 data-[vaul-drawer-direction=left]:left-0 data-[vaul-drawer-direction=left]:w-3/4 data-[vaul-drawer-direction=left]:border-r data-[vaul-drawer-direction=left]:sm:max-w-sm',
+          'fixed right-0 bottom-0 left-0 flex flex-col items-center gap-4 rounded-t-lg border-0 border-border bg-background pb-6 text-foreground outline-none data-[vaul-drawer-direction=left]:inset-y-0 data-[vaul-drawer-direction=left]:left-0 data-[vaul-drawer-direction=left]:w-3/4 data-[vaul-drawer-direction=left]:border-r data-[vaul-drawer-direction=left]:sm:max-w-sm',
           className
         )}
         {...props}
       >
-        <div className="mx-auto mt-4 hidden h-2 w-25 shrink-0 rounded-full bg-gray-700 group-data-[vaul-drawer-direction=bottom]/drawer-content:block" />
+        <div className="mx-auto mt-4 hidden h-2 w-25 shrink-0 rounded-full bg-muted-foreground group-data-[vaul-drawer-direction=bottom]/drawer-content:block" />
         {children}
       </DrawerPrimitive.Content>
     </DrawerPortal>
@@ -108,7 +108,7 @@ function DrawerTitle({
   return (
     <DrawerPrimitive.Title
       data-slot="drawer-title"
-      className={cn('text-xl font-semibold text-gray-700', className)}
+      className={cn('text-xl font-semibold text-foreground', className)}
       {...props}
     />
   );

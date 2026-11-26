@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { PiDownload, PiMapPin } from 'react-icons/pi';
+import { PiArrowDownRight, PiDownload, PiMapPin } from 'react-icons/pi';
 
 import {
   DropdownMenu,
@@ -7,92 +7,113 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger
 } from '@/components/ui/dropdown-menu';
-import { Separator } from '@/components/ui/separator';
 
 import { CopyEmailButton } from './CopyEmailButton';
-import SocialMediaShareButton from './SocialMediaShareButton';
 import { Section } from './layout/Section';
-import { ModeToggle } from './theme/ModeToggle';
+
+const socialLinks = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mauriciolizama/' },
+  { label: 'XING', href: 'https://www.xing.com/profile/Mauricio_Lizama' },
+  { label: 'GitHub', href: 'https://github.com/mlizama11' }
+];
 
 export default function Intro() {
   return (
-    <Section>
-      <div className="flex w-full flex-1 grow items-end justify-between gap-4 max-[700px]:flex-col max-[700px]:items-center">
-        <div className="flex h-full gap-4 max-[700px]:flex-col max-[700px]:items-center">
+    <Section id="home" className="relative">
+      <div className="bg-accent/10 pointer-events-none absolute -top-10 -right-20 -z-10 size-72 rounded-full blur-[110px]" />
+      <div className="grid items-center gap-10 md:grid-cols-[1fr_auto] md:gap-16">
+        <div className="flex flex-col items-start gap-8">
+          <div className="border-primary/20 bg-primary/5 text-primary flex items-center gap-2 rounded-full border px-3 py-1.5 font-mono text-xs tracking-wide">
+            <span className="bg-primary size-1.5 animate-pulse rounded-full" />
+            FULL STACK DEVELOPER{' '}
+            <span className="text-muted-foreground">/</span> EUROPEAN UNION
+          </div>
+          <div>
+            <p className="text-muted-foreground mb-2 font-mono text-sm">
+              HELLO, I&apos;M
+            </p>
+            <h1 className="font-montserrat text-foreground text-5xl leading-[1.05] font-semibold tracking-[-0.06em] sm:text-7xl">
+              Mauricio
+              <br />
+              <span className="text-primary">Lizama.</span>
+            </h1>
+          </div>
+          <div className="max-w-2xl space-y-3">
+            <p className="font-montserrat text-foreground text-xl font-medium sm:text-2xl">
+              Full Stack Developer &amp; Communications Specialist
+            </p>
+            <p className="text-muted-foreground max-w-xl text-sm leading-7 sm:text-base">
+              I build thoughtful digital products with TypeScript, React, and
+              Node.js—bringing a communicator&apos;s perspective to every
+              interface and interaction.
+            </p>
+            <p className="text-muted-foreground flex items-center gap-2 pt-1 text-xs">
+              <PiMapPin className="text-primary size-4" />
+              European Union
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="#works"
+              className="group bg-primary text-primary-foreground hover:bg-accent hover:text-accent-foreground inline-flex items-center gap-2 rounded-full px-5 py-3 font-mono text-sm font-medium transition"
+            >
+              Explore projects
+              <PiArrowDownRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+            </a>
+            <DropdownMenu>
+              <DropdownMenuTrigger className="border-border text-foreground hover:border-primary hover:text-primary inline-flex items-center gap-2 rounded-full border px-5 py-3 font-mono text-sm transition">
+                <PiDownload className="size-4" />
+                Download CV
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="start">
+                <DropdownMenuItem asChild>
+                  <a
+                    href="/assets/mlizama-resume-functional.pdf"
+                    target="_blank"
+                    rel="noreferrer"
+                    download
+                  >
+                    Functional
+                  </a>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <a
+                    href="/assets/mlizama-resume-creative.pdf"
+                    target="_blank"
+                    rel="noreferrer"
+                    download
+                  >
+                    Creative
+                  </a>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          </div>
+          <div className="border-border flex flex-wrap items-center gap-x-5 gap-y-2 border-t pt-5">
+            {socialLinks.map(({ label, href }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+                className="text-muted-foreground hover:text-primary font-mono text-xs transition"
+              >
+                {label} ↗
+              </a>
+            ))}
+            <CopyEmailButton />
+          </div>
+        </div>
+
+        <div className="mx-auto w-full max-w-76 md:mr-8">
           <Image
-            className="h-36 w-36 rounded-md border-none object-cover"
+            className="aspect-4/5 w-full rounded-2xl object-cover object-[50%_35%]"
             src="/assets/mlizama768x512.jpg"
-            alt="Next.js logo"
+            alt="Portrait of Mauricio Lizama"
             width={768}
             height={512}
             priority
           />
-          <div className="flex flex-col justify-between gap-4 max-[700px]:items-center">
-            <div className="flex flex-col gap-3 max-[700px]:items-center">
-              <h1 className="font-bold">Mauricio Lizama</h1>
-              <div>
-                <p className="text-lg font-medium">Full Stack Developer &</p>
-                <p className="text-lg font-medium">Communications Specialist</p>
-              </div>
-              <div className="flex items-center gap-1">
-                <PiMapPin className="h-4 w-4 text-gray-500 dark:text-gray-200" />
-                <p className="text-gray-500 dark:text-gray-200">
-                  European Union
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="flex h-36 flex-col items-end justify-between gap-4 max-[700px]:h-fit max-[700px]:flex-col-reverse max-[700px]:items-center max-[700px]:justify-center">
-          <a
-            href="https://linko.page/mlizama"
-            target="_blank"
-            className="bg-white"
-          >
-            <Image
-              className="h-20 w-auto"
-              src="/assets/mlizamaqrcode.png"
-              alt="GitHub Logo"
-              width={256}
-              height={256}
-            />
-          </a>
-          <DropdownMenu>
-            <DropdownMenuTrigger className="z-30 flex cursor-pointer items-center justify-center gap-2 rounded-md text-sm font-medium text-black outline-none hover:text-blue-400 focus-visible:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-200 dark:text-gray-300 dark:hover:text-blue-400">
-              <PiDownload className="mb-2 size-6 shrink-0" />
-              <span>Download CV</span>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
-              <DropdownMenuItem asChild>
-                <a
-                  href="/assets/mlizama-resume-functional.pdf"
-                  target="_blank"
-                  download
-                >
-                  Functional
-                </a>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <a
-                  href="/assets/mlizama-resume-creative.pdf"
-                  target="_blank"
-                  download
-                >
-                  Creative
-                </a>
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
-        </div>
-      </div>
-      <div>
-        <Separator className="my-6" />
-        <div className="flex items-center justify-between max-[500px]:flex-col-reverse max-[500px]:justify-center max-[500px]:gap-4">
-          <CopyEmailButton />
-          <div className="flex items-center gap-4">
-            <SocialMediaShareButton />
-            <ModeToggle />
-          </div>
         </div>
       </div>
     </Section>

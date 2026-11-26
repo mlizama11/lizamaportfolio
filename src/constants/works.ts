@@ -10,7 +10,7 @@ export const works: Works[] = [
         id: 1,
         title: 'Personal Portfolio Website',
         description:
-          'This portfolio website is built using Next.js and TypeScript, showcasing my projects, skills, and experience as a developer. It features a clean and modern design with responsive layouts, smooth animations, and easy navigation. The site use Contentful as a headless CMS to manage and update content seamlessly. Feel free to explore my work and get in touch!',
+          'Designed and built this portfolio with Next.js and TypeScript, using Contentful to manage editorial content. The responsive interface brings my software, media, and communications work together in one place.',
         img: '/assets/portfolio.jpg',
         techStack: [
           { title: 'TypeScript', logo: 'typescript' },
@@ -29,7 +29,7 @@ export const works: Works[] = [
         id: 2,
         title: 'Planted CO2 Software',
         description:
-          'I PLANTED GmbH is a startup focused on combating climate change through innovative solutions. As part of their team, I colaborated building a comprehensive CO2 reporting software that enables businesses to accurately track and report their carbon emissions. I worked with React in the frontend and NestJS in the backend. I warmly invite you to visit their website.',
+          'Contributed to a carbon-reporting product that helps businesses track and report emissions. Built across the React frontend and NestJS backend, working with a cross-functional team to deliver product improvements.',
         img: '/assets/plantedgreen.jpg',
         techStack: [
           { title: 'TypeScript', logo: 'typescript' },
@@ -49,7 +49,7 @@ export const works: Works[] = [
         id: 3,
         title: 'Emilia Prieto',
         description:
-          'The Emilia Prieto Project is dedicated to promoting and preserving the memory of this significant Costa Rican figure: an artist, educator, singer, and folklore scholar. The website serves as a digital platform collecting her most important artistic and intellectual work legacy. I originally developed this site using Bootstrap and recently upgraded it to Next.js. Visit the website to explore her contributions',
+          'Modernized the Emilia Prieto cultural archive by rebuilding its original Bootstrap site in Next.js. The platform brings together the Costa Rican artist, educator, singer, and folklore scholar’s work in a focused digital collection.',
         img: '/assets/emiliaprietoproject.jpg',
         techStack: [
           { title: 'TypeScript', logo: 'typescript' },

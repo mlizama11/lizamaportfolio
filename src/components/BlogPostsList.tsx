@@ -1,6 +1,7 @@
 import Image from 'next/image';
 
 import { fetchBlogPosts } from '@/contentful/blogPosts';
+import { getBlogMetadata } from '@/lib/blogMetadata';
 import { formatDate } from '@/lib/dateFormat';
 
 import { NextLink } from './NextLink';
@@ -9,55 +10,66 @@ export async function BlogPostsList() {
   const blogPosts = await fetchBlogPosts();
 
   return (
-    <div className="mt-6 space-y-4">
-      {blogPosts
-        .slice(0, 4)
+    <div className="mt-2 grid gap-4 md:grid-cols-2">
+      {[...blogPosts]
         .sort(
           (a, b) =>
             new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
         )
+        .slice(0, 4)
         .map((post) => {
           const formattedDate = formatDate(post.date);
           const formattedUpdatedAt = formatDate(post.updatedAt);
+          const { topics, readingTime } = getBlogMetadata(post);
           return (
-            <div
+            <article
               key={post.id}
-              className="flex items-start gap-4 max-[700px]:flex-col"
+              className="border-border bg-card hover:border-primary/40 flex h-full flex-col gap-4 rounded-xl border p-5 transition-colors sm:flex-row"
             >
               {post.image && (
                 <Image
                   src={post.image.src}
                   alt={post.image.alt}
-                  width={150}
-                  height={150}
-                  className="shrink-0 rounded"
-                  loading="eager"
+                  width={160}
+                  height={130}
+                  className="aspect-4/3 w-full shrink-0 rounded-lg object-cover sm:w-32"
+                  loading="lazy"
                 />
               )}
               <div className="flex flex-col gap-2">
-                <h3 className="font-semibold">{post.title}</h3>
-                <div className="flex items-center gap-1 max-[700px]:flex-col max-[700px]:items-start">
-                  <span className="text-xs text-gray-500 dark:text-gray-400">
-                    Published on {formattedDate}
-                  </span>
-                  <span className="max-[700px]:hidden">|</span>
-                  <span className="text-xs text-gray-500 dark:text-gray-400">
-                    Updated on {formattedUpdatedAt}
-                  </span>
+                <div className="flex flex-wrap gap-1.5">
+                  {topics.map((topic) => (
+                    <span
+                      key={topic}
+                      className="text-primary font-mono text-[9px]"
+                    >
+                      {topic}
+                    </span>
+                  ))}
                 </div>
-                <p className="text-sm text-gray-600 dark:text-gray-300">
+                <h3 className="font-montserrat text-card-foreground text-base font-semibold">
+                  {post.title}
+                </h3>
+                <div className="text-muted-foreground flex flex-wrap gap-x-2 gap-y-1 font-mono text-[9px]">
+                  <span>{formattedDate}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Updated {formattedUpdatedAt}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{readingTime} min read</span>
+                </div>
+                <p className="text-muted-foreground line-clamp-2 text-xs leading-6">
                   {post.description}
                 </p>
-                <div className="flex w-full items-center justify-end">
+                <div className="flex w-full items-center justify-end pt-1">
                   <NextLink
-                    className="text-xs text-gray-600 underline dark:text-gray-300"
+                    className="text-primary font-mono text-[10px] hover:underline"
                     href={`/blog/${post.slug}`}
                   >
-                    Read Article
+                    Read article ↗
                   </NextLink>
                 </div>
               </div>
-            </div>
+            </article>
           );
         })}
     </div>

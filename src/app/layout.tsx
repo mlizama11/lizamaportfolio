@@ -1,3 +1,4 @@
+import { MotionConfig } from 'motion/react';
 import type { Metadata, Viewport } from 'next';
 import { Fira_Code, Montserrat } from 'next/font/google';
 import { Toaster } from 'sonner';
@@ -54,8 +55,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' }
+    { media: '(prefers-color-scheme: light)', color: '#faf8f1' },
+    { media: '(prefers-color-scheme: dark)', color: '#0a0a0c' }
   ]
 };
 
@@ -75,22 +76,20 @@ export default async function RootLayout({
       >
         <ThemeProvider
           attribute="class"
-          defaultTheme="system"
-          enableSystem
+          defaultTheme="light"
+          enableSystem={false}
           disableTransitionOnChange
         >
-          <div
-            className={cn(
-              'flex min-h-screen w-300 flex-col justify-between gap-8 scroll-smooth'
-            )}
-          >
-            <Header />
-            <main className="flex grow flex-col gap-15 px-6">
-              {children}
-              <Toaster richColors />
-            </main>
-            <Footer />
-          </div>
+          <MotionConfig reducedMotion="user">
+            <div className="flex min-h-screen w-full max-w-360 flex-col justify-between gap-16 scroll-smooth">
+              <Header />
+              <main className="mx-auto flex w-full max-w-6xl grow flex-col gap-24 px-6 pt-8 pb-24 max-sm:gap-16 max-sm:px-5">
+                {children}
+              </main>
+              <Footer />
+              <Toaster richColors position="bottom-right" />
+            </div>
+          </MotionConfig>
         </ThemeProvider>
       </body>
     </html>

@@ -37,58 +37,65 @@ export function ProjectsListCard({
     }
   };
   return (
-    <Card className="min-w-80" key={id}>
+    <Card className="h-full min-w-0" key={`${type}-${id}`}>
       <CardHeader>
         <Image
           src={img}
           alt={title}
-          className="h-full w-full object-cover object-top-left"
+          className="h-full w-full object-cover object-[50%_30%] transition-transform duration-700 ease-out hover:scale-[1.035]"
           width={800}
           height={487}
-          loading="eager"
+          loading="lazy"
         />
       </CardHeader>
       <CardContent>
         <div>
+          <div className="mb-3 flex items-center justify-between gap-3">
+            <span className="text-primary font-mono text-[10px] tracking-[0.16em]">
+              {type.toUpperCase()}
+            </span>
+            <span className="text-muted-foreground font-mono text-[10px]">
+              {String(id).padStart(2, '0')}
+            </span>
+          </div>
           <div className="flex flex-col gap-3">
-            <h3>{title}</h3>
-            <div className="flex flex-col items-end">
-              <p className="text-sm text-gray-600 dark:text-gray-300">
-                {description}
-              </p>
-            </div>
+            <h3 className="font-montserrat text-card-foreground text-xl leading-snug font-semibold tracking-tight">
+              {title}
+            </h3>
+            <p className="text-muted-foreground text-sm leading-7">
+              {description}
+            </p>
           </div>
 
           {techStack && (
-            <div className="flex flex-col gap-3 pt-4">
-              <h5 className="font-bold">Tech Stack</h5>
-              <div className="flex flex-wrap gap-2">
-                {techStack.map(({ title, logo }) => (
-                  <div
+            <div className="flex flex-col gap-2.5 pt-5">
+              <span className="text-muted-foreground font-mono text-[10px] tracking-[0.16em]">
+                BUILT WITH
+              </span>
+              <div className="flex flex-wrap gap-1.5">
+                {techStack.map(({ title }) => (
+                  <span
                     key={title}
-                    className="overflow-hidden rounded-md border border-gray-200 shadow-2xl transition-transform duration-200 ease-out hover:shadow-md dark:border-gray-700 dark:hover:shadow-gray-200"
-                    aria-label={title}
-                    role="img"
+                    className="border-border bg-muted text-foreground rounded-md border px-2 py-1 font-mono text-[10px]"
                   >
-                    <Image
-                      src={`https://img.shields.io/badge/${title}-000000?logo=${logo}&logoSize=auto&color=white&logoColor=black`}
-                      alt={`${title} badge`}
-                      className="block h-auto w-full"
-                      width={100}
-                      height={24}
-                      unoptimized
-                    />
-                  </div>
+                    {title}
+                  </span>
                 ))}
               </div>
             </div>
           )}
         </div>
 
-        <div className="flex justify-end gap-4">
+        <div className="border-border flex flex-wrap justify-end gap-3 border-t pt-4">
           {sourceCode && (
-            <NextLink href={sourceCode} target="_blank" variant="blue">
-              Source code
+            <NextLink
+              href={sourceCode}
+              target="_blank"
+              rel="noreferrer"
+              variant="blue"
+              className="font-mono text-xs"
+            >
+              Repository ↗
             </NextLink>
           )}
           {type !== ProjectType.AUDIOVISUAL && (
@@ -96,11 +103,11 @@ export function ProjectsListCard({
               {isPdfLink(link) ? (
                 <Dialog open={isPdfModalOpen} onOpenChange={setIsPdfModalOpen}>
                   <DialogTrigger asChild>
-                    <Button variant="secondary">View PDF</Button>
+                    <Button variant="secondary">View document</Button>
                   </DialogTrigger>
                   <DialogContent
                     showCloseButton={false}
-                    className="flex w-[800px] flex-col items-center justify-center gap-0 overflow-hidden border-0 p-0 max-[900px]:w-[600px] max-[600px]:w-[90vw] dark:bg-neutral-900"
+                    className="flex w-200 flex-col items-center justify-center gap-0 overflow-hidden border-0 p-0 max-[900px]:w-150 max-[600px]:w-[90vw] dark:bg-neutral-900"
                   >
                     <DialogHeader className="sr-only">
                       <DialogTitle>{title}</DialogTitle>
@@ -109,7 +116,7 @@ export function ProjectsListCard({
                     <div className="aspect-auto w-full">
                       <iframe
                         title="pdf-viewer"
-                        className="inset-0 h-[600px] w-full"
+                        className="inset-0 h-150 w-full"
                         src={link}
                       />
                     </div>
@@ -127,8 +134,10 @@ export function ProjectsListCard({
                   target="_blank"
                   variant="secondary"
                   onClick={handleLinkClick}
+                  rel="noreferrer"
+                  className="font-mono text-xs"
                 >
-                  Visit Website
+                  Live project ↗
                 </NextLink>
               )}
             </>
@@ -136,18 +145,18 @@ export function ProjectsListCard({
           {type === ProjectType.AUDIOVISUAL && (
             <Dialog>
               <DialogTrigger asChild>
-                <Button variant="secondary">Check Video</Button>
+                <Button variant="secondary">Watch video</Button>
               </DialogTrigger>
 
               <DialogContent
                 showCloseButton={false}
-                className="flex w-[600px] flex-col items-center justify-center gap-0 overflow-hidden border-0 p-0 max-[700px]:w-[380px] max-[400px]:w-full dark:bg-neutral-900"
+                className="flex w-150 flex-col items-center justify-center gap-0 overflow-hidden border-0 p-0 max-[700px]:w-95 max-[400px]:w-full dark:bg-neutral-900"
               >
                 <DialogHeader className="sr-only">
                   <DialogTitle>{title}</DialogTitle>
                   <DialogDescription>{description}</DialogDescription>
                 </DialogHeader>
-                <div className="aspect-video w-full max-[700px]:w-[380px] max-[400px]:w-full">
+                <div className="aspect-video w-full max-[700px]:w-95 max-[400px]:w-full">
                   <iframe
                     title="vimeo-player"
                     className="inset-0 h-full w-full"

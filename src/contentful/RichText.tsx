@@ -4,6 +4,7 @@ import {
   Block,
   INLINES,
   Inline,
+  MARKS,
   Document as RichTextDocument
 } from '@contentful/rich-text-types';
 import Image from 'next/image';
@@ -16,6 +17,13 @@ type RichTextProps = {
 
 function RichText({ document }: RichTextProps) {
   const options = {
+    renderMark: {
+      [MARKS.CODE]: (text: React.ReactNode) => (
+        <code className="rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[0.9em] text-foreground">
+          {text}
+        </code>
+      )
+    },
     renderNode: {
       [BLOCKS.EMBEDDED_ASSET]: (node: Block | Inline) => {
         const { file, title, description } = node.data.target.fields;
@@ -49,14 +57,20 @@ function RichText({ document }: RichTextProps) {
       },
 
       [BLOCKS.PARAGRAPH]: (node: Block | Inline, children: React.ReactNode) => {
-        return <p className="mb-4 leading-6">{children}</p>;
+        return (
+          <p className="mb-6 text-[15px] leading-8 text-muted-foreground">{children}</p>
+        );
       },
       [BLOCKS.HEADING_4]: (node: Block | Inline, children: React.ReactNode) => {
-        return <h4 className="mb-4">{children}</h4>;
+        return (
+          <h2 className="font-montserrat mt-10 mb-4 text-2xl font-semibold text-foreground">
+            {children}
+          </h2>
+        );
       },
       [BLOCKS.QUOTE]: (node: Block | Inline, children: React.ReactNode) => {
         return (
-          <blockquote className="mb-4 border-l-4 border-gray-300 bg-gray-100 p-4 dark:border-gray-500 dark:bg-gray-800 [&>p:first-child]:m-0">
+          <blockquote className="my-8 border-l-2 border-primary bg-muted px-5 py-4 text-foreground [&>p:first-child]:m-0">
             {children}
           </blockquote>
         );
@@ -71,7 +85,7 @@ function RichText({ document }: RichTextProps) {
           <NextLink
             href={url}
             target="_blank"
-            className="font-bold text-green-700 hover:text-blue-800 dark:text-green-500 dark:hover:text-blue-400"
+            className="font-medium text-primary underline decoration-primary/30 underline-offset-4 hover:text-foreground"
           >
             {children}
           </NextLink>
@@ -83,7 +97,11 @@ function RichText({ document }: RichTextProps) {
     return null;
   }
 
-  return <>{documentToReactComponents(document, options)}</>;
+  return (
+    <div className="max-w-none text-[15px] leading-8 text-muted-foreground [&_pre]:my-7 [&_pre]:overflow-x-auto [&_pre]:rounded-xl [&_pre]:border [&_pre]:border-border [&_pre]:bg-card [&_pre]:p-5 [&_pre]:font-mono [&_pre]:text-sm [&_pre]:leading-7 [&_pre]:text-card-foreground">
+      {documentToReactComponents(document, options)}
+    </div>
+  );
 }
 
 export default RichText;

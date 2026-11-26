@@ -18,26 +18,28 @@ export function ModeToggle() {
     return null;
   }
 
-  const isDarkMode =
-    theme === 'dark' ||
-    (theme === 'system' &&
-      typeof window !== 'undefined' &&
-      window.matchMedia('(prefers-color-scheme: dark)').matches);
+  const isDarkMode = theme === 'dark';
 
   const toggleDarkMode = (checked: boolean) => {
     setTheme(checked ? 'dark' : 'light');
   };
 
   return (
-    <div className="flex items-center space-x-2">
-      <PiSun className="h-5 w-5 text-yellow-500" />
+    <div className="flex items-center gap-1.5">
+      <PiSun
+        aria-hidden="true"
+        className="size-4 text-primary"
+      />
       <Switch
         id="dark-mode-switch"
         checked={isDarkMode}
         onCheckedChange={toggleDarkMode}
         aria-label="Toggle dark mode"
       />
-      <PiMoon className="h-5 w-5 text-gray-500" />
+      <PiMoon
+        aria-hidden="true"
+        className="size-4 text-muted-foreground"
+      />
     </div>
   );
 }
