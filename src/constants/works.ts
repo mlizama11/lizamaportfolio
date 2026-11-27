@@ -67,7 +67,7 @@ export const works: Works[] = [
         id: 4,
         title: 'Cecilia Amighetti Prieto Memorial & Archive',
         description:
-          'Built a bilingual, searchable digital memorial and archive for Costa Rican painter Cecilia Amighetti Prieto. The site brings together her biography, 36 artworks, career timeline, exhibitions, press coverage, and archival audio.',
+          'Built a bilingual, searchable digital memorial and archive for Costa Rican painter Cecilia Amighetti. The site brings together her biography, 36 artworks, career timeline, exhibitions, press coverage, and archival audio.',
         img: '/assets/ceciliaamighetti.webp',
         techStack: [
           { title: 'React', logo: 'react' },
