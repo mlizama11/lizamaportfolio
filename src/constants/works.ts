@@ -11,7 +11,7 @@ export const works: Works[] = [
         title: 'Personal Portfolio Website',
         description:
           'Designed and built this portfolio with Next.js and TypeScript, using Contentful to manage editorial content. The responsive interface brings my software, media, and communications work together in one place.',
-        img: '/assets/portfolio.jpg',
+        img: '/assets/mlportfolio.jpg',
         techStack: [
           { title: 'TypeScript', logo: 'typescript' },
           { title: 'Next.js', logo: 'next.js' },
@@ -50,7 +50,7 @@ export const works: Works[] = [
         title: 'Emilia Prieto',
         description:
           'Modernized the Emilia Prieto cultural archive by rebuilding its original Bootstrap site in Next.js. The platform brings together the Costa Rican artist, educator, singer, and folklore scholar’s work in a focused digital collection.',
-        img: '/assets/emiliaprietoproject.jpg',
+        img: '/assets/emiliaprietowebsite.jpg',
         techStack: [
           { title: 'TypeScript', logo: 'typescript' },
           { title: 'Next.js', logo: 'next.js' },
