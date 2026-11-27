@@ -83,7 +83,7 @@ export default async function RootLayout({
         >
           <LanguageProvider>
             <MotionConfig reducedMotion="user">
-              <div className="flex min-h-screen w-full max-w-360 flex-col justify-between gap-16 scroll-smooth">
+              <div className="flex min-h-screen w-full max-w-360 flex-col justify-between gap-16 overflow-x-clip scroll-smooth">
                 <Header />
                 <main className="mx-auto flex w-full max-w-6xl grow flex-col gap-24 px-6 pt-8 pb-24 max-sm:gap-16 max-sm:px-5">
                   {children}

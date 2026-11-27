@@ -25,7 +25,7 @@ export function ModeToggle() {
   };
 
   return (
-    <div className="flex items-center gap-1.5">
+    <div className="flex shrink-0 items-center gap-1.5">
       <PiSun aria-hidden="true" className="text-primary size-4" />
       <Switch
         id="dark-mode-switch"

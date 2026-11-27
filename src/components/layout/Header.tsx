@@ -54,7 +54,7 @@ export default function Header() {
             scaleX: shouldReduceMotion ? scrollYProgress : scrollProgress
           }}
         />
-        <div className="mx-auto flex h-20 w-full max-w-300 items-center justify-between px-6">
+        <div className="mx-auto flex h-20 w-full max-w-300 items-center justify-between px-6 max-[340px]:px-4">
           <Link
             href="/#home"
             aria-label="Mauricio Lizama home"
@@ -118,7 +118,7 @@ export default function Header() {
             ))}
           </div>
 
-          <div className="border-border flex items-center gap-2 max-[900px]:mr-2 max-[900px]:ml-auto min-[900px]:border-l min-[900px]:pl-3">
+          <div className="border-border flex shrink-0 items-center gap-2 max-[900px]:mr-2 max-[900px]:ml-auto min-[900px]:border-l min-[900px]:pl-3">
             <LanguageToggle />
             <div className="border-border border-l pl-2">
               <ModeToggle />
@@ -129,7 +129,7 @@ export default function Header() {
             type="button"
             aria-label={isOpen ? t.nav.menuClose : t.nav.menuOpen}
             aria-expanded={isOpen}
-            className="border-border text-foreground hover:bg-muted focus-visible:ring-ring flex size-10 items-center justify-center rounded-lg border transition-colors focus-visible:ring-2 focus-visible:outline-none min-[900px]:hidden"
+            className="border-border text-foreground hover:bg-muted focus-visible:ring-ring flex size-10 shrink-0 items-center justify-center rounded-lg border transition-colors focus-visible:ring-2 focus-visible:outline-none min-[900px]:hidden"
             onClick={() => setIsOpen((open) => !open)}
           >
             <motion.span

@@ -26,9 +26,9 @@ export default function Intro() {
   return (
     <Section id="home" className="relative">
       <div className="bg-accent/10 pointer-events-none absolute -top-10 -right-20 -z-10 size-72 rounded-full blur-[110px]" />
-      <div className="grid grid-flow-row-dense items-center gap-10 md:grid-cols-[1fr_auto] md:gap-12">
-        <div className="order-2 flex flex-col items-start gap-8 md:order-1">
-          <div className="border-primary/20 bg-primary/5 text-primary flex items-center gap-2 rounded-full border px-3 py-1.5 font-mono text-xs tracking-wide">
+      <div className="grid grid-flow-row-dense items-center gap-10 min-[900px]:grid-cols-[1fr_auto] md:gap-12">
+        <div className="order-2 flex flex-col items-start gap-8 min-[900px]:order-1">
+          <div className="border-primary/20 bg-primary/5 text-primary flex items-center gap-2 rounded-full border px-3 py-1.5 font-mono text-xs tracking-wide whitespace-nowrap">
             <span className="bg-primary size-1.5 animate-pulse rounded-full" />
             {t.intro.badge} <span className="text-muted-foreground">/</span>{' '}
             {t.intro.union}

@@ -26,7 +26,7 @@ export function LanguageToggle({ className }: { className?: string }) {
     return (
       <div
         className={cn(
-          'border-border text-foreground inline-flex h-9 items-center gap-1.5 rounded-lg border px-2.5 font-mono text-xs',
+          'border-border text-foreground inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border px-2.5 font-mono text-xs',
           className
         )}
       >
@@ -40,7 +40,7 @@ export function LanguageToggle({ className }: { className?: string }) {
     <DropdownMenu>
       <DropdownMenuTrigger
         className={cn(
-          'border-border text-foreground hover:border-primary/50 hover:bg-muted focus-visible:ring-ring inline-flex h-9 items-center gap-1.5 rounded-lg border px-2.5 font-mono text-xs transition-colors focus-visible:ring-2 focus-visible:outline-none',
+          'border-border text-foreground hover:border-primary/50 hover:bg-muted focus-visible:ring-ring inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border px-2.5 font-mono text-xs transition-colors focus-visible:ring-2 focus-visible:outline-none',
           className
         )}
         aria-label={`Change language (currently ${currentLocaleInfo.label})`}
@@ -51,7 +51,7 @@ export function LanguageToggle({ className }: { className?: string }) {
           {currentLocaleInfo.shortLabel}
         </span>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-36">
+      <DropdownMenuContent align="end" collisionPadding={8} className="w-36">
         {localeList.map((item) => {
           const isSelected = item.code === locale;
           return (
