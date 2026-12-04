@@ -49,17 +49,18 @@ export const works: Works[] = [
         id: 3,
         title: 'Emilia Prieto',
         description:
-          'Modernized the Emilia Prieto cultural archive by rebuilding its original Bootstrap site in Next.js. The platform brings together the Costa Rican artist, educator, singer, and folklore scholar’s work in a focused digital collection.',
-        img: '/assets/emiliaprietowebsite.jpg',
+          'Rebuilt and expanded the official Emilia Prieto memorial with Next.js, covering her biography, artworks, songs, books, essays, and historical archive.',
+        img: '/assets/emiliaprieto.jpg',
         techStack: [
           { title: 'TypeScript', logo: 'typescript' },
           { title: 'Next.js', logo: 'next.js' },
           { title: 'React', logo: 'react' },
           { title: 'Tailwind CSS', logo: 'tailwindcss' },
-          { title: 'Shadcn', logo: 'shadcnui' },
           { title: 'Radix UI', logo: 'radixui' },
           { title: 'Motion', logo: 'framer' },
-          { title: 'MDX', logo: 'markdown' }
+          { title: 'MDX', logo: 'markdown' },
+          { title: 'Antigravity', logo: 'antigravity' },
+          { title: 'GitHub Copilot', logo: 'githubcopilot' }
         ],
         link: 'https://emiliaprieto.com/'
       },

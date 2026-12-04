@@ -81,7 +81,7 @@ export const de: Translations = {
         type: ProjectType.WEBDEV,
         title: 'Emilia Prieto',
         description:
-          'Modernisierung des Kulturarchivs von Emilia Prieto durch Neugestaltung der ursprünglichen Bootstrap-Website mit Next.js. Die Plattform bündelt das Schaffen der costa-ricanischen Künstlerin, Pädagogin, Sängerin und Folkloreforscherin in einer digitalen Sammlung.'
+          'Neuentwicklung und Erweiterung des offiziellen Emilia-Prieto-Gedenkprojekts mit Next.js – mit Biografie, Kunstwerken, Liedern, Büchern, Essays und historischem Archiv.'
       },
       {
         id: 4,
